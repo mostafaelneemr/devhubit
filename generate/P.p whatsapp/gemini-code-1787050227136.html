@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>DevHubIT - Ultra Pro WhatsApp Avatar</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="bg-[#030712] min-h-screen flex flex-col items-center justify-center p-6 text-white font-sans">
+
+    <div class="bg-[#0B0F19] border border-slate-800/80 p-8 rounded-3xl max-w-md w-full text-center shadow-2xl relative overflow-hidden">
+        <!-- Background Ambient Glow -->
+        <div class="absolute -top-20 -right-20 w-48 h-48 bg-blue-600/20 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-20 -left-20 w-48 h-48 bg-emerald-600/20 rounded-full blur-3xl pointer-events-none"></div>
+
+        <h2 class="text-2xl font-black mb-1 tracking-tight">هوية واتساب <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-emerald-400">DevHubIT</span></h2>
+        <p class="text-slate-400 text-xs mb-6">تصميم Brand Mark نقي عالي التباين للأجهزة والشاشات الصغيرة</p>
+
+        <!-- Preview Wrapper (Simulating WhatsApp Circular Profile) -->
+        <div class="relative w-64 h-64 mx-auto mb-8 rounded-full overflow-hidden p-1 bg-gradient-to-tr from-blue-600 via-slate-800 to-emerald-500 shadow-2xl shadow-blue-500/10 flex items-center justify-center">
+            <div class="w-full h-full rounded-full overflow-hidden bg-[#030712]">
+                <canvas id="avatarCanvas" width="1200" height="1200" class="w-full h-full object-cover"></canvas>
+            </div>
+        </div>
+
+        <button onclick="downloadAvatar()" class="w-full bg-gradient-to-r from-blue-600 to-emerald-600 hover:from-blue-500 hover:to-emerald-500 text-white font-black py-4 px-6 rounded-2xl transition shadow-lg shadow-blue-600/20 flex items-center justify-center gap-3 text-base">
+            <i class="fa-solid fa-download text-lg"></i>
+            تحميل صورة البروفايل (4K PNG)
+        </button>
+        <div class="text-[11px] text-slate-500 mt-3 font-medium">أبعاد 1200×1200 بكسل مع مساحة أمان دائرية 100%</div>
+    </div>
+
+    <script>
+        function drawAvatar() {
+            const canvas = document.getElementById('avatarCanvas');
+            const ctx = canvas.getContext('2d');
+            const w = canvas.width;
+            const h = canvas.height;
+            const cx = w / 2;
+            const cy = h / 2;
+
+            // 1. Premium Background with Radial Lighting
+            const bgGrad = ctx.createRadialGradient(cx, cy, 50, cx, cy, w / 2);
+            bgGrad.addColorStop(0, '#0F172A');
+            bgGrad.addColorStop(0.7, '#050814');
+            bgGrad.addColorStop(1, '#02040A');
+            ctx.fillStyle = bgGrad;
+            ctx.fillRect(0, 0, w, h);
+
+            // Subtle Background Tech Grid
+            ctx.strokeStyle = 'rgba(255, 255, 255, 0.025)';
+            ctx.lineWidth = 3;
+            const step = 75;
+            for (let x = 0; x <= w; x += step) {
+                ctx.beginPath();
+                ctx.moveTo(x, 0);
+                ctx.lineTo(x, h);
+                ctx.stroke();
+            }
+            for (let y = 0; y <= h; y += step) {
+                ctx.beginPath();
+                ctx.moveTo(0, y);
+                ctx.lineTo(w, y);
+                ctx.stroke();
+            }
+
+            // Central Glow Aura
+            const aura = ctx.createRadialGradient(cx, cy, 20, cx, cy, 420);
+            aura.addColorStop(0, 'rgba(37, 99, 235, 0.28)');
+            aura.addColorStop(0.5, 'rgba(16, 185, 129, 0.12)');
+            aura.addColorStop(1, 'transparent');
+            ctx.fillStyle = aura;
+            ctx.fillRect(0, 0, w, h);
+
+            // Helper to draw isometric diamond layer
+            function drawIsoLayer(yOffset, fillStyle, strokeStyle, strokeW, glowColor) {
+                const layerWidth = 260;
+                const layerHeight = 135;
+
+                ctx.save();
+                if (glowColor) {
+                    ctx.shadowColor = glowColor;
+                    ctx.shadowBlur = 40;
+                }
+                ctx.beginPath();
+                ctx.moveTo(cx, cy + yOffset - layerHeight);
+                ctx.lineTo(cx + layerWidth, cy + yOffset);
+                ctx.lineTo(cx, cy + yOffset + layerHeight);
+                ctx.lineTo(cx - layerWidth, cy + yOffset);
+                ctx.closePath();
+
+                ctx.fillStyle = fillStyle;
+                ctx.fill();
+
+                if (strokeStyle) {
+                    ctx.strokeStyle = strokeStyle;
+                    ctx.lineWidth = strokeW;
+                    ctx.stroke();
+                }
+                ctx.restore();
+            }
+
+            // 2. LAYER 1 (Base: Enterprise Data Infrastructure)
+            const baseGrad = ctx.createLinearGradient(cx - 260, cy + 160, cx + 260, cy + 160);
+            baseGrad.addColorStop(0, '#0F172A');
+            baseGrad.addColorStop(0.5, '#1E293B');
+            baseGrad.addColorStop(1, '#090D16');
+            drawIsoLayer(160, baseGrad, 'rgba(148, 163, 184, 0.25)', 4, null);
+
+            // 3. LAYER 2 (Middle: Cloud API & Business Logic Engine)
+            const blueGrad = ctx.createLinearGradient(cx - 260, cy + 10, cx + 260, cy + 10);
+            blueGrad.addColorStop(0, '#2563EB');
+            blueGrad.addColorStop(0.6, '#3B82F6');
+            blueGrad.addColorStop(1, '#1D4ED8');
+            drawIsoLayer(10, blueGrad, 'rgba(255, 255, 255, 0.4)', 5, 'rgba(37, 99, 235, 0.4)');
+
+            // 4. LAYER 3 (Top: Modern UI & Digital Solutions)
+            const greenGrad = ctx.createLinearGradient(cx - 260, cy - 140, cx + 260, cy - 140);
+            greenGrad.addColorStop(0, '#10B981');
+            greenGrad.addColorStop(0.5, '#34D399');
+            greenGrad.addColorStop(1, '#059669');
+            drawIsoLayer(-140, greenGrad, 'rgba(255, 255, 255, 0.7)', 6, 'rgba(16, 185, 129, 0.6)');
+
+            // Core Light Point on the apex
+            ctx.fillStyle = '#FFFFFF';
+            ctx.shadowColor = '#FFFFFF';
+            ctx.shadowBlur = 20;
+            ctx.beginPath();
+            ctx.arc(cx, cy - 275, 10, 0, Math.PI * 2);
+            ctx.fill();
+
+            // 5. Clean Monogram Label at Bottom ("DEVHUB IT")
+            ctx.shadowBlur = 0;
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            
+            // "DEVHUB"
+            ctx.font = '900 80px system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
+            ctx.fillStyle = '#FFFFFF';
+            ctx.fillText('DEVHUB', cx - 75, cy + 390);
+
+            // "IT" Badge
+            const badgeW = 105;
+            const badgeH = 75;
+            const badgeX = cx + 100;
+            const badgeY = cy + 352;
+
+            ctx.fillStyle = greenGrad;
+            ctx.beginPath();
+            ctx.roundRect(badgeX, badgeY, badgeW, badgeH, 18);
+            ctx.fill();
+
+            ctx.fillStyle = '#FFFFFF';
+            ctx.font = '900 48px system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
+            ctx.fillText('IT', badgeX + (badgeW / 2), badgeY + (badgeH / 2) + 2);
+        }
+
+        function downloadAvatar() {
+            drawAvatar();
+            const canvas = document.getElementById('avatarCanvas');
+            const link = document.createElement('a');
+            link.download = 'devhubit-ultra-avatar.png';
+            link.href = canvas.toDataURL('image/png', 1.0);
+            link.click();
+        }
+
+        window.onload = drawAvatar;
+    </script>
+</body>
+</html>

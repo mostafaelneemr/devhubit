@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>DevHubIT - Accurate Logo Exporter</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-900 min-h-screen flex flex-col items-center justify-center p-6 text-white font-sans">
+
+    <div class="bg-slate-800 border border-slate-700 p-8 rounded-3xl max-w-2xl w-full text-center shadow-2xl">
+        <h2 class="text-2xl font-black mb-2 text-white">تصدير الشعار المعدل <span class="text-blue-400">DevHub</span><span class="text-emerald-400">IT</span></h2>
+        <p class="text-slate-400 text-sm mb-6">مسافات محسوبة هندسياً بدقة 4K فائقة</p>
+
+        <!-- Preview Canvas -->
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 mb-6 flex items-center justify-center shadow-inner">
+            <canvas id="logoCanvas" width="1800" height="390" class="w-full h-auto"></canvas>
+        </div>
+
+        <!-- Buttons -->
+        <div class="flex flex-wrap gap-4 justify-center">
+            <button onclick="downloadPNG(false)" class="bg-blue-600 hover:bg-blue-500 text-white font-bold px-6 py-3 rounded-xl transition shadow-lg shadow-blue-600/30">
+                تحميل PNG (خلفية بيضاء)
+            </button>
+            <button onclick="downloadPNG(true)" class="bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-6 py-3 rounded-xl transition shadow-lg shadow-emerald-600/30">
+                تحميل PNG (خلفية شفافة)
+            </button>
+        </div>
+    </div>
+
+    <script>
+        function drawLogo(transparent = false) {
+            const canvas = document.getElementById('logoCanvas');
+            const ctx = canvas.getContext('2d');
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+            if (!transparent) {
+                ctx.fillStyle = '#FFFFFF';
+                ctx.fillRect(0, 0, canvas.width, canvas.height);
+            }
+
+            const scale = 3;
+            ctx.save();
+            ctx.scale(scale, scale);
+
+            // 1. Draw Stack Layers
+            const ox = 25, oy = 24;
+
+            // Base Layer
+            ctx.fillStyle = '#0F172A';
+            ctx.beginPath();
+            ctx.moveTo(ox + 38, oy + 74);
+            ctx.lineTo(ox + 70, oy + 56);
+            ctx.lineTo(ox + 38, oy + 42);
+            ctx.lineTo(ox + 6, oy + 56);
+            ctx.closePath();
+            ctx.fill();
+
+            // Middle Layer
+            const blueGrad = ctx.createLinearGradient(ox, oy + 20, ox + 75, oy + 52);
+            blueGrad.addColorStop(0, '#3B82F6');
+            blueGrad.addColorStop(1, '#1D4ED8');
+            ctx.fillStyle = blueGrad;
+            ctx.beginPath();
+            ctx.moveTo(ox + 38, oy + 52);
+            ctx.lineTo(ox + 70, oy + 34);
+            ctx.lineTo(ox + 38, oy + 20);
+            ctx.lineTo(ox + 6, oy + 34);
+            ctx.closePath();
+            ctx.fill();
+
+            // Top Layer
+            const greenGrad = ctx.createLinearGradient(ox, oy - 2, ox + 75, oy + 30);
+            greenGrad.addColorStop(0, '#10B981');
+            greenGrad.addColorStop(1, '#059669');
+            ctx.fillStyle = greenGrad;
+            ctx.beginPath();
+            ctx.moveTo(ox + 38, oy + 30);
+            ctx.lineTo(ox + 70, oy + 12);
+            ctx.lineTo(ox + 38, oy - 2);
+            ctx.lineTo(ox + 6, oy + 12);
+            ctx.closePath();
+            ctx.fill();
+
+            // 2. Dynamic Typography with Safe Gap
+            let currentX = 135;
+            ctx.textAlign = 'left';
+
+            // Draw "Dev"
+            ctx.fillStyle = '#0F172A';
+            ctx.font = '900 44px system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
+            ctx.fillText('Dev', currentX, 72);
+            currentX += ctx.measureText('Dev').width + 12;
+
+            // Draw "Hub"
+            ctx.fillStyle = '#2563EB';
+            ctx.fillText('Hub', currentX, 72);
+            currentX += ctx.measureText('Hub').width + 14;
+
+            // Draw "IT" Badge
+            ctx.fillStyle = greenGrad;
+            ctx.roundRect(currentX, 34, 54, 42, 10);
+            ctx.fill();
+
+            ctx.fillStyle = '#FFFFFF';
+            ctx.font = '900 22px system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
+            ctx.textAlign = 'center';
+            ctx.fillText('IT', currentX + 27, 63);
+
+            // Draw Tagline
+            ctx.textAlign = 'left';
+            ctx.fillStyle = '#64748B';
+            ctx.font = '700 11px system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
+            ctx.letterSpacing = '3px';
+            ctx.fillText('HIGH-PERFORMANCE TECH SOLUTIONS', 136, 98);
+
+            ctx.restore();
+        }
+
+        function downloadPNG(transparent) {
+            drawLogo(transparent);
+            const canvas = document.getElementById('logoCanvas');
+            const link = document.createElement('a');
+            link.download = transparent ? 'devhubit-logo-transparent.png' : 'devhubit-logo-white.png';
+            link.href = canvas.toDataURL('image/png', 1.0);
+            link.click();
+            drawLogo(false);
+        }
+
+        window.onload = () => drawLogo(false);
+    </script>
+</body>
+</html>
