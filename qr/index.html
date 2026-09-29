@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Primary SEO Metadata -->
+  <title>Free QR Code Generator | DEVHUBIT QR</title>
+  <meta name="description" content="Create free QR Codes for websites, WhatsApp, phone numbers, email, Wi-Fi, locations and more with DEVHUBIT QR. Fast, privacy-first, and high-resolution export.">
+  <meta name="keywords" content="QR code generator, free QR code, DEVHUBIT QR, WhatsApp QR, WiFi QR code, digital business card QR, SVG QR code">
+  <meta name="author" content="DEVHUBIT">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://qr.devhubit.com/">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://qr.devhubit.com/">
+  <meta property="og:title" content="Free QR Code Generator | DEVHUBIT QR">
+  <meta property="og:description" content="Create free QR Codes for websites, WhatsApp, phone numbers, email, Wi-Fi, locations and more with DEVHUBIT QR.">
+  <meta property="og:image" content="https://devhubit.com/img/og-preview.png">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://qr.devhubit.com/">
+  <meta name="twitter:title" content="Free QR Code Generator | DEVHUBIT QR">
+  <meta name="twitter:description" content="Create free QR Codes for websites, WhatsApp, phone numbers, email, Wi-Fi, locations and more with DEVHUBIT QR.">
+  <meta name="twitter:image" content="https://devhubit.com/img/og-preview.png">
+
+  <!-- Google Fonts: Inter & Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- App Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- QR Code Styling Library (Production CDN) -->
+  <script src="https://cdn.jsdelivr.net/npm/qr-code-styling@1.6.0-rc.1/lib/qr-code-styling.js"></script>
+</head>
+<body>
+
+  <div class="app-wrapper">
+    <!-- Header -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="https://qr.devhubit.com/" class="brand-link" aria-label="DEVHUBIT QR Homepage">
+          <!-- DEVHUBIT Official Isometric Logo Mark -->
+          <svg class="brand-icon-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Top emerald diamond -->
+            <polygon points="50,14 86,32 50,48 14,32" fill="url(#gradEmerald)"/>
+            <!-- Middle blue diamond -->
+            <polygon points="50,38 86,55 50,71 14,55" fill="url(#gradBlue)"/>
+            <!-- Bottom dark slate diamond -->
+            <polygon points="50,61 86,78 50,94 14,78" fill="#0F172A"/>
+            <defs>
+              <linearGradient id="gradEmerald" x1="14" y1="14" x2="86" y2="48" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#10B981"/>
+                <stop offset="1" stop-color="#059669"/>
+              </linearGradient>
+              <linearGradient id="gradBlue" x1="14" y1="38" x2="86" y2="71" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#3B82F6"/>
+                <stop offset="1" stop-color="#1D4ED8"/>
+              </linearGradient>
+            </defs>
+          </svg>
+          <div class="brand-text-wrap">
+            <span class="brand-name">Dev<span class="hub">Hub</span></span>
+            <span class="brand-badge">IT</span>
+            <span class="product-sub-badge">QR</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="nav-links" aria-label="Main Navigation">
+          <a href="#qr-generator" class="nav-item active"><i class="fa-solid fa-qrcode"></i> QR Generator</a>
+          <button type="button" class="nav-item" id="navDigitalProfileBtn" style="background:none; border:none; cursor:pointer;" onclick="document.querySelector('[data-type=profile]').click();"><i class="fa-solid fa-id-badge"></i> Digital Profile</button>
+          <a href="#history-section" class="nav-item"><i class="fa-solid fa-clock-rotate-left"></i> History</a>
+          <a href="https://devhubit.com/" target="_blank" rel="noopener" class="nav-btn-link">
+            <span>About DEVHUBIT</span>
+            <i class="fa-solid fa-arrow-up-right-from-square" style="font-size:0.75rem;"></i>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="main-content" id="qr-generator">
+      <div class="container">
+
+        <!-- Hero Section -->
+        <section class="hero-section">
+          <div class="hero-pill">
+            <span class="hero-pill-dot"></span>
+            Official Free Utility by DEVHUBIT
+          </div>
+          <h1 class="hero-title">Create a QR Code for <span class="gradient-text">Anything</span></h1>
+          <p class="hero-subtitle">
+            Create QR Codes for websites, WhatsApp, phone calls, email, Wi-Fi, locations and more — completely free.
+          </p>
+
+          <!-- Popular QR Codes Presets (Section 15) -->
+          <div class="popular-presets-wrap" aria-label="Popular QR Presets">
+            <span class="preset-label">Popular:</span>
+            <button type="button" class="preset-chip" data-type="website">
+              <i class="fa-solid fa-globe" style="color:var(--color-primary);"></i> My Website
+            </button>
+            <button type="button" class="preset-chip" data-type="whatsapp">
+              <i class="fa-brands fa-whatsapp" style="color:#10b981;"></i> WhatsApp
+            </button>
+            <button type="button" class="preset-chip" data-type="phone">
+              <i class="fa-solid fa-phone" style="color:#0284c7;"></i> Call Me
+            </button>
+            <button type="button" class="preset-chip" data-type="email">
+              <i class="fa-solid fa-envelope" style="color:#f59e0b;"></i> Email Me
+            </button>
+            <button type="button" class="preset-chip" data-type="wifi">
+              <i class="fa-solid fa-wifi" style="color:#6366f1;"></i> Wi-Fi
+            </button>
+            <button type="button" class="preset-chip" data-type="location">
+              <i class="fa-solid fa-location-dot" style="color:#ef4444;"></i> Google Maps
+            </button>
+            <button type="button" class="preset-chip" data-type="car-contact">
+              <i class="fa-solid fa-car" style="color:#f59e0b;"></i> Car Parking
+            </button>
+          </div>
+        </section>
+
+        <!-- 2-Column Application Layout -->
+        <div class="app-grid">
+
+          <!-- Left Column: Steps 1 & 2 (Configuration) -->
+          <section class="panel-card" aria-label="QR Configuration Form">
+
+            <!-- Stepper Progress Bar -->
+            <div class="wizard-stepper">
+              <div class="step-item active">
+                <span class="step-number">1</span>
+                <span>Type</span>
+              </div>
+              <div class="step-divider"></div>
+              <div class="step-item active">
+                <span class="step-number">2</span>
+                <span>Content</span>
+              </div>
+              <div class="step-divider"></div>
+              <div class="step-item">
+                <span class="step-number">3</span>
+                <span>Export</span>
+              </div>
+            </div>
+
+            <!-- Step 1: Type Selection Grid -->
+            <div class="section-heading-wrap">
+              <span class="section-tag">Step 1: Choose Function</span>
+              <h2 class="section-title">What do you want your QR Code to do?</h2>
+            </div>
+
+            <div class="qr-types-grid" role="tablist" aria-label="QR Code Type Selection">
+              <button type="button" class="type-btn active" data-type="website" role="tab" aria-selected="true">
+                <div class="type-icon"><i class="fa-solid fa-globe"></i></div>
+                <span class="type-label">Website</span>
+              </button>
+
+              <button type="button" class="type-btn" data-type="whatsapp" role="tab" aria-selected="false">
+                <div class="type-icon"><i class="fa-brands fa-whatsapp"></i></div>
+                <span class="type-label">WhatsApp</span>
+              </button>
+
+              <button type="button" class="type-btn" data-type="phone" role="tab" aria-selected="false">
+                <div class="type-icon"><i class="fa-solid fa-phone"></i></div>
+                <span class="type-label">Phone</span>
+              </button>
+
+              <button type="button" class="type-btn" data-type="email" role="tab" aria-selected="false">
+                <div class="type-icon"><i class="fa-solid fa-envelope"></i></div>
+                <span class="type-label">Email</span>
+              </button>
+
+              <button type="button" class="type-btn" data-type="location" role="tab" aria-selected="false">
+                <div class="type-icon"><i class="fa-solid fa-location-dot"></i></div>
+                <span class="type-label">Location</span>
+              </button>
+
+              <button type="button" class="type-btn" data-type="text" role="tab" aria-selected="false">
+                <div class="type-icon"><i class="fa-solid fa-file-lines"></i></div>
+                <span class="type-label">Text</span>
+              </button>
+
+              <button type="button" class="type-btn" data-type="wifi" role="tab" aria-selected="false">
+                <div class="type-icon"><i class="fa-solid fa-wifi"></i></div>
+                <span class="type-label">Wi-Fi</span>
+              </button>
+
+              <button type="button" class="type-btn" data-type="profile" role="tab" aria-selected="false">
+                <span class="type-badge-pro">Digital Card</span>
+                <div class="type-icon"><i class="fa-solid fa-id-card"></i></div>
+                <span class="type-label">Profile</span>
+              </button>
+
+              <button type="button" class="type-btn" data-type="car-contact" role="tab" aria-selected="false">
+                <span class="type-badge-pro" style="background:linear-gradient(90deg,#f59e0b,#ef4444);color:#fff;">Car</span>
+                <div class="type-icon"><i class="fa-solid fa-car"></i></div>
+                <span class="type-label">Car Contact</span>
+              </button>
+            </div>
+
+            <!-- Step 2: Dynamic Form Fields Container -->
+            <form id="qrForm" onsubmit="event.preventDefault();" class="form-panel">
+              <div id="dynamicFormContainer">
+                <!-- Dynamically rendered by script.js based on selected type -->
+              </div>
+
+              <!-- Form Action Buttons -->
+              <div class="form-actions-toolbar">
+                <button type="button" class="btn-primary" id="btnManualGenerate">
+                  <i class="fa-solid fa-bolt"></i> Generate QR Code
+                </button>
+                <button type="button" class="btn-secondary" id="btnResetForm" title="Clear inputs and start over">
+                  <i class="fa-solid fa-rotate-left"></i> Reset
+                </button>
+              </div>
+            </form>
+
+            <!-- QR Customization Accordion (Section 8) -->
+            <div class="customization-section">
+              <button type="button" class="accordion-header" id="customAccordionBtn" aria-expanded="false" aria-controls="customAccordionBody">
+                <div class="accordion-title-wrap">
+                  <i class="fa-solid fa-palette" style="color:var(--color-primary);"></i>
+                  <span>Customize Design & Colors</span>
+                  <span style="font-size:0.75rem; font-weight:600; color:var(--color-muted); background:var(--bg-card-subtle); padding:2px 8px; border-radius:12px;">Optional</span>
+                </div>
+                <i class="fa-solid fa-chevron-down accordion-icon"></i>
+              </button>
+
+              <div class="accordion-body" id="customAccordionBody">
+                <div class="custom-grid">
+                  <!-- Foreground Color -->
+                  <div class="form-group">
+                    <label class="form-label">QR Foreground Color</label>
+                    <div class="color-picker-wrap">
+                      <input type="color" id="fgColorInput" class="color-input" value="#0f172a" title="Choose QR color">
+                      <span style="font-size:0.85rem; font-weight:600; color:var(--color-slate);">Color Palette</span>
+                    </div>
+                    <div class="color-swatches">
+                      <span class="color-swatch" style="background:#0f172a;" data-target="fg" data-color="#0f172a" title="DEVHUBIT Slate"></span>
+                      <span class="color-swatch" style="background:#2563eb;" data-target="fg" data-color="#2563eb" title="DEVHUBIT Blue"></span>
+                      <span class="color-swatch" style="background:#10b981;" data-target="fg" data-color="#10b981" title="Emerald Green"></span>
+                      <span class="color-swatch" style="background:#4f46e5;" data-target="fg" data-color="#4f46e5" title="Indigo"></span>
+                      <span class="color-swatch" style="background:#7c3aed;" data-target="fg" data-color="#7c3aed" title="Purple"></span>
+                    </div>
+                  </div>
+
+                  <!-- Background Color -->
+                  <div class="form-group">
+                    <label class="form-label">Background Color</label>
+                    <div class="color-picker-wrap">
+                      <input type="color" id="bgColorInput" class="color-input" value="#ffffff" title="Choose background color">
+                      <span style="font-size:0.85rem; font-weight:600; color:var(--color-slate);">Background</span>
+                    </div>
+                    <div class="color-swatches">
+                      <span class="color-swatch" style="background:#ffffff;" data-target="bg" data-color="#ffffff" title="Pure White"></span>
+                      <span class="color-swatch" style="background:#f8fafc;" data-target="bg" data-color="#f8fafc" title="Soft Slate"></span>
+                      <span class="color-swatch" style="background:#fffbeb;" data-target="bg" data-color="#fffbeb" title="Cream"></span>
+                    </div>
+                  </div>
+
+                  <!-- Error Correction Level -->
+                  <div class="form-group">
+                    <label class="form-label" for="errorCorrectionSelect">Error Correction</label>
+                    <select id="errorCorrectionSelect" class="form-select no-icon">
+                      <option value="L">L - Low (7% restoration)</option>
+                      <option value="M" selected>M - Medium (15% - Recommended)</option>
+                      <option value="Q">Q - Quartile (25% restoration)</option>
+                      <option value="H">H - High (30% - Best for Print / Logo)</option>
+                    </select>
+                  </div>
+
+                  <!-- Export Resolution Slider -->
+                  <div class="form-group">
+                    <label class="form-label">
+                      <span>Export Resolution</span>
+                      <span class="range-val" id="qrSizeVal">1024px</span>
+                    </label>
+                    <div class="range-slider-wrap">
+                      <input type="range" id="qrSizeSlider" class="range-slider" min="512" max="2048" step="256" value="1024" />
+                    </div>
+                  </div>
+
+                  <!-- DEVHUBIT Logo in Center -->
+                  <div class="form-group" style="grid-column: 1 / -1;">
+                    <label class="checkbox-label" for="includeLogoCheckbox">
+                      <input type="checkbox" id="includeLogoCheckbox" />
+                      <span>Include DEVHUBIT Logo in QR Center (Automatically optimizes error correction)</span>
+                    </label>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </section>
+
+          <!-- Right Column: Step 3 (Live Preview & Downloads) -->
+          <aside class="preview-sticky-wrap" aria-label="QR Code Preview and Downloads">
+            <div class="preview-card">
+              <div class="preview-header">
+                <div class="preview-title">
+                  <i class="fa-solid fa-qrcode" style="color:var(--color-primary);"></i>
+                  <span>Live Preview</span>
+                </div>
+                <div class="preview-status-badge">
+                  <span class="status-dot-pulse"></span>
+                  Instant Sync
+                </div>
+              </div>
+
+              <!-- QR Code Frame Outer -->
+              <div class="qr-frame-outer" id="qrFrameOuter">
+                <div id="qrCanvasContainer">
+                  <!-- QR Code or Canvas renders here -->
+                </div>
+
+                <!-- Empty State Illustration -->
+                <div class="qr-empty-state" id="qrEmptyState">
+                  <i class="fa-solid fa-qrcode qr-empty-icon"></i>
+                  <div class="qr-empty-text">Your QR Code will appear here</div>
+                  <div class="qr-empty-sub">Choose a type on the left and enter your details to generate your QR instantly.</div>
+                </div>
+              </div>
+
+              <!-- Contextual Explanation Badge (Section 7) -->
+              <div class="qr-explanation-box" id="qrExplanationBox" style="display:none;">
+                <i class="fa-solid fa-circle-check explanation-icon"></i>
+                <div>
+                  <div class="explanation-text" id="qrExplanationText"></div>
+                  <span class="explanation-action-hint" id="qrActionHint"></span>
+                </div>
+              </div>
+
+              <!-- Download Buttons (Section 9) -->
+              <div class="download-section">
+                <div class="download-btn-group">
+                  <button type="button" class="btn-download" id="btnDownloadPng" disabled title="Download high resolution PNG image">
+                    <i class="fa-solid fa-file-image"></i>
+                    <span>PNG</span>
+                  </button>
+                  <button type="button" class="btn-download" id="btnDownloadJpg" disabled title="Download JPG image">
+                    <i class="fa-solid fa-image"></i>
+                    <span>JPG</span>
+                  </button>
+                  <button type="button" class="btn-download" id="btnDownloadSvg" disabled title="Download scalable vector graphic SVG for print & design">
+                    <i class="fa-solid fa-bezier-curve"></i>
+                    <span>SVG</span>
+                  </button>
+                </div>
+
+                <!-- Secondary Actions (Copy & Reset) -->
+                <div class="secondary-actions">
+                  <button type="button" class="btn-copy-content" id="btnCopyContent" disabled title="Copy the raw URL or content">
+                    <i class="fa-regular fa-copy"></i> Copy Content
+                  </button>
+                </div>
+              </div>
+
+              <!-- Privacy Notice (Section 17 & 24) -->
+              <div class="privacy-badge">
+                <i class="fa-solid fa-shield-halved"></i>
+                <span>Your QR data stays in your browser. We don't upload your QR content.</span>
+              </div>
+
+            </div>
+          </aside>
+
+        </div>
+
+        <!-- Recent / Saved QR Codes (Section 16) -->
+        <section class="history-section" id="history-section" aria-label="Recently Generated QR Codes">
+          <div class="history-header">
+            <h3 class="history-title">
+              <i class="fa-solid fa-clock-rotate-left" style="color:var(--color-primary);"></i>
+              <span>Recent QR Codes on this Device</span>
+            </h3>
+            <button type="button" class="btn-clear-history" id="btnClearHistory">
+              <i class="fa-solid fa-trash-can"></i> Clear History
+            </button>
+          </div>
+          <div class="history-list" id="historyList">
+            <!-- Dynamically populated from localStorage -->
+          </div>
+        </section>
+
+      </div>
+    </main>
+
+    <!-- Standalone Digital Profile Card Modal (Section 4) -->
+    <div class="profile-modal-backdrop" id="profileModalBackdrop" role="dialog" aria-modal="true" aria-label="Digital Profile Card">
+      <div class="profile-card-modal">
+        <div class="profile-hero-banner">
+          <button type="button" class="btn-close-modal" id="btnCloseProfileModal" aria-label="Close modal">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+        <div class="profile-body-content" id="profileModalContent">
+          <!-- Populated by script.js -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Toast Container -->
+    <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <div style="display:flex; align-items:center; gap:8px;">
+            <strong style="color:var(--color-dark); font-weight:800; font-size:1.05rem;">DEVHUBIT QR</strong>
+            <span style="font-size:0.75rem; color:var(--color-muted);">• Free Utility Tool</span>
+          </div>
+          <p class="footer-copy">
+            A free tool by <a href="https://devhubit.com/" target="_blank" rel="noopener" style="font-weight:700; color:var(--color-primary);">DEVHUBIT</a> — High-Performance Tech Solutions.
+          </p>
+        </div>
+        <div class="footer-links">
+          <a href="https://devhubit.com/" target="_blank" rel="noopener" class="footer-link">DEVHUBIT Home</a>
+          <a href="https://devhubit.com/#services-list" target="_blank" rel="noopener" class="footer-link">Software Engineering</a>
+          <a href="https://wa.me/201555646040" target="_blank" rel="noopener" class="footer-link"><i class="fa-brands fa-whatsapp"></i> Support</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Main JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
