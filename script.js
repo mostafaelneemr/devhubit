@@ -13,6 +13,7 @@
     currentRawData: '',
     currentExplanation: '',
     isValid: false,
+    captionText: '',
     customization: {
       fgColor: '#0f172a',
       bgColor: '#ffffff',
@@ -54,7 +55,9 @@
     includeLogoCheckbox: document.getElementById('includeLogoCheckbox'),
     toastContainer: document.getElementById('toastContainer'),
     profileModalBackdrop: document.getElementById('profileModalBackdrop'),
-    btnCloseProfileModal: document.getElementById('btnCloseProfileModal')
+    btnCloseProfileModal: document.getElementById('btnCloseProfileModal'),
+    qrCaptionInput: document.getElementById('qrCaptionInput'),
+    qrCaptionDisplay: document.getElementById('qrCaptionDisplay')
   };
 
   // --- Dynamic Form Schema ---
@@ -331,6 +334,14 @@
     if (elements.btnCloseProfileModal) {
       elements.btnCloseProfileModal.addEventListener('click', () => {
         elements.profileModalBackdrop.classList.remove('open');
+      });
+    }
+
+    // Caption Text Input — live preview update
+    if (elements.qrCaptionInput) {
+      elements.qrCaptionInput.addEventListener('input', (e) => {
+        STATE.captionText = e.target.value;
+        updateCaptionDisplay();
       });
     }
   }
@@ -1181,6 +1192,7 @@
       elements.qrContainer.innerHTML = '';
       elements.emptyState.style.display = 'flex';
       elements.explanationBox.style.display = 'none';
+      updateCaptionDisplay(false);
       return;
     }
 
@@ -1191,11 +1203,27 @@
     elements.explanationActionHint.textContent = result.actionHint || 'Ready to scan.';
 
     renderQrCode(result.data);
+    updateCaptionDisplay(true);
 
     // Save to history on explicit generation or once valid
     if (isExplicitAction) {
       saveToHistory(STATE.currentType, result.explanation, result.data);
       showToast('QR Code generated successfully!', 'success');
+    }
+  }
+
+  // --- Update Caption Display in Live Preview ---
+  function updateCaptionDisplay(qrIsValid) {
+    if (!elements.qrCaptionDisplay) return;
+    const text = STATE.captionText ? STATE.captionText.trim() : '';
+    const show = text && (qrIsValid !== false) && STATE.isValid;
+    if (show) {
+      elements.qrCaptionDisplay.textContent = text;
+      const isRtl = /[\u0600-\u06FF\u0590-\u05FF]/.test(text);
+      elements.qrCaptionDisplay.setAttribute('dir', isRtl ? 'rtl' : 'ltr');
+      elements.qrCaptionDisplay.style.display = 'block';
+    } else {
+      elements.qrCaptionDisplay.style.display = 'none';
     }
   }
 
@@ -1296,56 +1324,39 @@
       return;
     }
 
+    // If a caption/label is configured, use composite download
+    const caption = STATE.captionText ? STATE.captionText.trim() : '';
+    if (caption) {
+      await downloadWithCaption(extension, caption);
+      return;
+    }
+
+    // --- Original caption-free download path ---
     const typeName = STATE.currentType;
     const cleanFileName = `devhubit-qr-${typeName}`;
 
     try {
       if (STATE.qrInstance && typeof STATE.qrInstance.download === 'function') {
-        // High resolution export
         const exportInstance = new QRCodeStyling({
           width: STATE.customization.size || 1024,
           height: STATE.customization.size || 1024,
           type: extension === 'svg' ? 'svg' : 'canvas',
           data: STATE.currentRawData,
-          dotsOptions: {
-            color: STATE.customization.fgColor,
-            type: 'rounded'
-          },
-          backgroundOptions: {
-            color: STATE.customization.bgColor
-          },
-          cornersSquareOptions: {
-            color: STATE.customization.fgColor,
-            type: 'extra-rounded'
-          },
-          cornersDotOptions: {
-            color: STATE.customization.fgColor,
-            type: 'dot'
-          },
-          qrOptions: {
-            errorCorrectionLevel: STATE.customization.errorCorrection
-          }
+          dotsOptions: { color: STATE.customization.fgColor, type: 'rounded' },
+          backgroundOptions: { color: STATE.customization.bgColor },
+          cornersSquareOptions: { color: STATE.customization.fgColor, type: 'extra-rounded' },
+          cornersDotOptions: { color: STATE.customization.fgColor, type: 'dot' },
+          qrOptions: { errorCorrectionLevel: STATE.customization.errorCorrection }
         });
-
         if (STATE.customization.includeLogo) {
-          exportInstance.update({
-            image: DEVHUBIT_SVG_LOGO,
-            imageOptions: { margin: 8, imageSize: 0.35 }
-          });
+          exportInstance.update({ image: DEVHUBIT_SVG_LOGO, imageOptions: { margin: 8, imageSize: 0.35 } });
         }
-
-        await exportInstance.download({
-          name: cleanFileName,
-          extension: extension
-        });
-
+        await exportInstance.download({ name: cleanFileName, extension: extension });
         showToast(`Downloaded ${extension.toUpperCase()} successfully!`, 'success');
         saveToHistory(STATE.currentType, STATE.currentExplanation, STATE.currentRawData);
       } else {
-        // Native Canvas download fallback
         const svgOrCanvas = elements.qrContainer.querySelector('canvas, svg');
         if (!svgOrCanvas) return;
-
         if (svgOrCanvas.tagName.toLowerCase() === 'canvas') {
           const link = document.createElement('a');
           link.download = `${cleanFileName}.${extension === 'jpeg' ? 'jpg' : extension}`;
@@ -1358,6 +1369,129 @@
       console.error('Download error:', err);
       showToast('Failed to download QR code: ' + err.message, 'error');
     }
+  }
+
+  // --- Download QR + Caption Text (composite) ---
+  async function downloadWithCaption(extension, caption) {
+    const cleanFileName = `devhubit-qr-${STATE.currentType}`;
+    const size     = STATE.customization.size || 1024;
+    const fgColor  = STATE.customization.fgColor;
+    const bgColor  = STATE.customization.bgColor;
+    const errLevel = STATE.customization.includeLogo ? 'H' : STATE.customization.errorCorrection;
+
+    const baseOptions = {
+      width: size, height: size,
+      data: STATE.currentRawData,
+      dotsOptions: { color: fgColor, type: 'rounded' },
+      backgroundOptions: { color: bgColor },
+      cornersSquareOptions: { color: fgColor, type: 'extra-rounded' },
+      cornersDotOptions: { color: fgColor, type: 'dot' },
+      qrOptions: { errorCorrectionLevel: errLevel }
+    };
+    if (STATE.customization.includeLogo) {
+      baseOptions.image = DEVHUBIT_SVG_LOGO;
+      baseOptions.imageOptions = { margin: 8, imageSize: 0.35 };
+    }
+
+    const fontSize   = Math.max(28, Math.round(size * 0.048));
+    const paddingTop = Math.round(size * 0.032);
+    const paddingBot = Math.round(size * 0.040);
+    const textAreaH  = paddingTop + fontSize + paddingBot;
+    const totalH     = size + textAreaH;
+    const isRtl      = /[\u0600-\u06FF\u0590-\u05FF]/.test(caption);
+
+    try {
+      if (extension === 'svg') {
+        const inst = new QRCodeStyling({ ...baseOptions, type: 'svg' });
+        const blob = await inst.getRawData('svg');
+        const svgStr = await blob.text();
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(svgStr, 'image/svg+xml');
+        const svgEl = doc.documentElement;
+        svgEl.setAttribute('height', String(totalH));
+        const vb = svgEl.getAttribute('viewBox');
+        svgEl.setAttribute('viewBox', vb ? vb.replace(/(\d+(?:\.\d+)?)$/, String(totalH)) : `0 0 ${size} ${totalH}`);
+
+        const bgRect = doc.createElementNS('http://www.w3.org/2000/svg', 'rect');
+        bgRect.setAttribute('x', '0'); bgRect.setAttribute('y', String(size));
+        bgRect.setAttribute('width', String(size)); bgRect.setAttribute('height', String(textAreaH));
+        bgRect.setAttribute('fill', bgColor);
+        svgEl.appendChild(bgRect);
+
+        const textEl = doc.createElementNS('http://www.w3.org/2000/svg', 'text');
+        textEl.setAttribute('x', String(size / 2));
+        textEl.setAttribute('y', String(size + paddingTop + fontSize));
+        textEl.setAttribute('text-anchor', 'middle');
+        textEl.setAttribute('dominant-baseline', 'auto');
+        textEl.setAttribute('font-family', 'Cairo, Inter, Arial, sans-serif');
+        textEl.setAttribute('font-size', String(fontSize));
+        textEl.setAttribute('font-weight', '700');
+        textEl.setAttribute('fill', fgColor);
+        textEl.setAttribute('direction', isRtl ? 'rtl' : 'ltr');
+        textEl.setAttribute('unicode-bidi', 'plaintext');
+        textEl.textContent = caption;
+        svgEl.appendChild(textEl);
+
+        const newSvgStr = '<?xml version="1.0" encoding="UTF-8"?>\n' + new XMLSerializer().serializeToString(doc);
+        triggerBlobDownload(new Blob([newSvgStr], { type: 'image/svg+xml;charset=utf-8' }), `${cleanFileName}.svg`);
+        showToast('Downloaded SVG with text label!', 'success');
+        saveToHistory(STATE.currentType, STATE.currentExplanation, STATE.currentRawData);
+
+      } else {
+        const inst = new QRCodeStyling({ ...baseOptions, type: 'canvas' });
+        const qrBlob = await inst.getRawData('png');
+        const canvas = document.createElement('canvas');
+        canvas.width = size; canvas.height = totalH;
+        const ctx = canvas.getContext('2d');
+        ctx.fillStyle = bgColor;
+        ctx.fillRect(0, 0, size, totalH);
+
+        const img = new Image();
+        const qrUrl = URL.createObjectURL(qrBlob);
+        await new Promise((resolve, reject) => { img.onload = resolve; img.onerror = reject; img.src = qrUrl; });
+        ctx.drawImage(img, 0, 0, size, size);
+        URL.revokeObjectURL(qrUrl);
+
+        ctx.fillStyle = fgColor;
+        ctx.font = `bold ${fontSize}px "Cairo", "Inter", Arial, sans-serif`;
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.direction = isRtl ? 'rtl' : 'ltr';
+        const maxW = size - 48;
+        let drawCaption = caption;
+        if (ctx.measureText(drawCaption).width > maxW) {
+          while (ctx.measureText(drawCaption + '…').width > maxW && drawCaption.length > 1) drawCaption = drawCaption.slice(0, -1);
+          drawCaption += '…';
+        }
+        ctx.fillText(drawCaption, size / 2, size + paddingTop + fontSize / 2);
+
+        const mimeType = extension === 'jpeg' ? 'image/jpeg' : 'image/png';
+        const ext = extension === 'jpeg' ? 'jpg' : 'png';
+        canvas.toBlob((finalBlob) => {
+          if (finalBlob) {
+            triggerBlobDownload(finalBlob, `${cleanFileName}.${ext}`);
+            showToast(`Downloaded ${ext.toUpperCase()} with text label!`, 'success');
+            saveToHistory(STATE.currentType, STATE.currentExplanation, STATE.currentRawData);
+          } else {
+            showToast('Image generation failed — try again.', 'error');
+          }
+        }, mimeType, 0.95);
+      }
+    } catch (err) {
+      console.error('Caption download error:', err);
+      showToast('Download failed: ' + err.message, 'error');
+    }
+  }
+
+  // --- Generic Blob Download Helper ---
+  function triggerBlobDownload(blob, filename) {
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url; a.download = filename;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    setTimeout(() => URL.revokeObjectURL(url), 1500);
   }
 
   // --- Copy QR Raw Content / URL ---
@@ -1402,6 +1536,7 @@
     elements.qrFrameOuter.classList.remove('has-qr');
     elements.emptyState.style.display = 'flex';
     elements.explanationBox.style.display = 'none';
+    updateCaptionDisplay(false);
     updateDownloadButtonStates(false);
     showToast('Reset form to empty state', 'info');
   }

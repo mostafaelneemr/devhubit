@@ -29,12 +29,12 @@ var CAR_CONTACT_CONFIG = {
    * Arabic pre-filled WhatsApp message.
    * The visitor must manually press Send — it is never sent automatically.
    */
-  message: "من فضلك محتاجك تحرك العربية",
+  message: "لو محتاج تحرك العربية تواصل علي",
 
   /**
    * Page title shown at the top of the contact page.
    * Displayed as an Arabic heading to the person who scans the QR.
    */
-  pageTitle: "من فضلك محتاجك تحرك العربية"
+  pageTitle: "لو محتاج تحرك العربية تواصل علي"
 
 };

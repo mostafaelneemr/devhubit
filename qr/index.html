@@ -10,18 +10,18 @@
   <meta name="keywords" content="QR code generator, free QR code, DEVHUBIT QR, WhatsApp QR, WiFi QR code, digital business card QR, SVG QR code">
   <meta name="author" content="DEVHUBIT">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://qr.devhubit.com/">
+  <link rel="canonical" href="https://devhubit.com/">
 
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://qr.devhubit.com/">
+  <meta property="og:url" content="https://devhubit.com/">
   <meta property="og:title" content="Free QR Code Generator | DEVHUBIT QR">
   <meta property="og:description" content="Create free QR Codes for websites, WhatsApp, phone numbers, email, Wi-Fi, locations and more with DEVHUBIT QR.">
   <meta property="og:image" content="https://devhubit.com/img/og-preview.png">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:url" content="https://qr.devhubit.com/">
+  <meta name="twitter:url" content="https://devhubit.com/">
   <meta name="twitter:title" content="Free QR Code Generator | DEVHUBIT QR">
   <meta name="twitter:description" content="Create free QR Codes for websites, WhatsApp, phone numbers, email, Wi-Fi, locations and more with DEVHUBIT QR.">
   <meta name="twitter:image" content="https://devhubit.com/img/og-preview.png">
@@ -46,7 +46,7 @@
     <!-- Header -->
     <header class="site-header">
       <div class="container header-inner">
-        <a href="https://qr.devhubit.com/" class="brand-link" aria-label="DEVHUBIT QR Homepage">
+        <a href="https://devhubit.com/" class="brand-link" aria-label="DEVHUBIT QR Homepage">
           <!-- DEVHUBIT Official Isometric Logo Mark -->
           <svg class="brand-icon-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
             <!-- Top emerald diamond -->
@@ -322,6 +322,9 @@
                   <!-- QR Code or Canvas renders here -->
                 </div>
 
+                <!-- Caption text: shown live below the QR code in the preview -->
+                <div class="qr-caption-display" id="qrCaptionDisplay" style="display:none;"></div>
+
                 <!-- Empty State Illustration -->
                 <div class="qr-empty-state" id="qrEmptyState">
                   <i class="fa-solid fa-qrcode qr-empty-icon"></i>
@@ -341,6 +344,30 @@
 
               <!-- Download Buttons (Section 9) -->
               <div class="download-section">
+
+                <!-- Caption / Label Text Input -->
+                <div class="caption-input-wrap" id="captionInputWrap">
+                  <label class="caption-input-label" for="qrCaptionInput">
+                    <i class="fa-solid fa-font"></i>
+                    <span>Text Below QR Code</span>
+                    <span class="caption-optional">Optional</span>
+                  </label>
+                  <div class="input-with-icon">
+                    <i class="fa-solid fa-pen input-icon"></i>
+                    <input type="text"
+                           id="qrCaptionInput"
+                           class="form-input"
+                           placeholder="Example: Call Me, اتصل علي، Scan Me..."
+                           autocomplete="off"
+                           dir="auto"
+                           maxlength="80" />
+                  </div>
+                  <div class="caption-hint">
+                    <i class="fa-solid fa-arrow-down" style="font-size:0.65rem;"></i>
+                    Appears below the QR in downloads. Does not change the encoded URL.
+                  </div>
+                </div>
+
                 <div class="download-btn-group">
                   <button type="button" class="btn-download" id="btnDownloadPng" disabled title="Download high resolution PNG image">
                     <i class="fa-solid fa-file-image"></i>
