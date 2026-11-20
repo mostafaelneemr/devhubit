@@ -5,7 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <!-- Primary SEO Title & Meta Description -->
-    <title x-text="lang === 'ar' ? currentProject.title.ar + ' | دراسة حالة DevHubIT' : currentProject.title.en + ' | DevHubIT Case Study'"></title>
+    <title x-text="lang === 'ar' ? currentProject.title.ar + ' | دراسة حالة DevHubIT' : currentProject.title.en + ' | DevHubIT Case Study'">Case Studies | DevHubIT</title>
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+    <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
     <meta name="description" content="Explore DevHubIT's engineering case studies: custom enterprise ERP systems, real-time IoT analytics dashboards, high-speed corporate portals, and e-commerce platforms.">
     <meta name="keywords" content="DevHubIT Case Studies, Custom ERP Case Study, IoT Analytics Dashboard, Enterprise Software Engineering">
     <meta name="author" content="DevHubIT Engineering Team">
@@ -96,7 +99,7 @@
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 
     <!-- Alpine.js -->
-    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.1/dist/cdn.min.js"></script>
 
     <style>
         body { font-family: 'Cairo', sans-serif; overflow-x: hidden; }
@@ -147,7 +150,7 @@
 
             <a href="index.html#portfolio" class="hidden sm:flex items-center gap-2 text-xs font-bold text-slate-600 hover:text-brand-600 transition bg-slate-100/80 border border-slate-200 px-3 py-1.5 rounded-lg shadow-sm">
                 <i class="fa-solid" :class="lang === 'ar' ? 'fa-arrow-right' : 'fa-arrow-left'"></i>
-                <span x-text="lang === 'ar' ? 'العودة للمشاريع' : 'Back to Projects'"></span>
+                <span x-text="lang === 'ar' ? 'العودة للمشاريع' : 'Back to Projects'">Back to Projects</span>
             </a>
         </div>
 
@@ -155,7 +158,7 @@
         <div class="flex items-center gap-3 sm:gap-4">
             
             <!-- Mobile Back Button -->
-            <a href="index.html#portfolio" class="sm:hidden text-xs font-bold text-slate-600 hover:text-brand-600 transition bg-slate-100 border border-slate-200 p-2 rounded-lg">
+            <a href="index.html#portfolio" aria-label="Back to portfolio" class="sm:hidden text-xs font-bold text-slate-600 hover:text-brand-600 transition bg-slate-100 border border-slate-200 p-2 rounded-lg">
                 <i class="fa-solid" :class="lang === 'ar' ? 'fa-arrow-right' : 'fa-arrow-left'"></i>
             </a>
 
@@ -163,7 +166,7 @@
             <button @click="lang = (lang === 'ar' ? 'en' : 'ar')" 
                     class="flex items-center gap-2 px-3 py-2 rounded-xl border border-slate-200 bg-white text-xs font-bold text-slate-700 hover:border-brand-500 hover:text-brand-600 transition shadow-sm">
                 <i class="fa-solid fa-globe text-brand-600 text-sm"></i>
-                <span x-text="lang === 'ar' ? 'English' : 'عربي'"></span>
+                <span x-text="lang === 'ar' ? 'English' : 'عربي'">عربي</span>
             </button>
 
             <!-- WhatsApp CTA Button -->
@@ -171,8 +174,8 @@
                target="_blank" 
                class="bg-gradient-to-r from-emerald-600 to-emerald-500 hover:from-emerald-500 hover:to-emerald-400 text-white px-4 py-2.5 rounded-xl font-bold text-xs sm:text-sm shadow-md shadow-emerald-600/25 flex items-center gap-2 transition transform hover:-translate-y-0.5">
                 <i class="fa-brands fa-whatsapp text-lg"></i>
-                <span class="hidden md:inline" x-text="lang === 'ar' ? 'تواصل عبر الواتساب' : 'Contact via WhatsApp'"></span>
-                <span class="md:hidden" x-text="lang === 'ar' ? 'واتساب' : 'WhatsApp'"></span>
+                <span class="hidden md:inline" x-text="lang === 'ar' ? 'تواصل عبر الواتساب' : 'Contact via WhatsApp'">Contact via WhatsApp</span>
+                <span class="md:hidden" x-text="lang === 'ar' ? 'واتساب' : 'WhatsApp'">WhatsApp</span>
             </a>
         </div>
     </div>
@@ -196,7 +199,7 @@
                 
                 <span class="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-3 py-1.5 rounded-full shadow-sm">
                     <span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping inline-block"></span>
-                    <span x-text="lang === 'ar' ? 'نظام حي ويعمل بكفاءة' : 'Production Verified'"></span>
+                    <span x-text="lang === 'ar' ? 'نظام حي ويعمل بكفاءة' : 'Production Verified'">Production Verified</span>
                 </span>
             </div>
 
@@ -215,20 +218,20 @@
                 <div class="flex flex-wrap items-center gap-x-6 gap-y-3 text-xs sm:text-sm text-slate-600">
                     <div class="flex items-center gap-2">
                         <i class="fa-solid fa-building text-brand-600"></i>
-                        <span class="font-bold text-slate-900" x-text="lang === 'ar' ? 'القطاع:' : 'Industry:'"></span>
+                        <span class="font-bold text-slate-900" x-text="lang === 'ar' ? 'القطاع:' : 'Industry:'">Industry:</span>
                         <span x-text="lang === 'ar' ? currentProject.industry.ar : currentProject.industry.en"></span>
                     </div>
 
                     <div class="flex items-center gap-2">
                         <i class="fa-solid fa-laptop-code text-brand-600"></i>
-                        <span class="font-bold text-slate-900" x-text="lang === 'ar' ? 'نوع النظام:' : 'System Type:'"></span>
+                        <span class="font-bold text-slate-900" x-text="lang === 'ar' ? 'نوع النظام:' : 'System Type:'">System Type:</span>
                         <span x-text="lang === 'ar' ? currentProject.type.ar : currentProject.type.en"></span>
                     </div>
                 </div>
 
                 <!-- Tech Stack Tags -->
                 <div class="flex flex-wrap items-center gap-2 pt-2">
-                    <span class="text-xs font-bold text-slate-500 me-2" x-text="lang === 'ar' ? 'معمارية النظام:' : 'Capabilities:'"></span>
+                    <span class="text-xs font-bold text-slate-500 me-2" x-text="lang === 'ar' ? 'معمارية النظام:' : 'Capabilities:'">Capabilities:</span>
                     <template x-for="tech in currentProject.techStack" :key="tech">
                         <span class="bg-white border border-slate-200 text-slate-700 font-mono text-xs px-3 py-1 rounded-lg shadow-sm" x-text="tech"></span>
                     </template>
@@ -242,7 +245,7 @@
                    target="_blank"
                    class="bg-brand-600 hover:bg-brand-700 text-white font-extrabold text-sm sm:text-base px-7 py-3.5 rounded-xl shadow-lg shadow-brand-500/25 flex items-center gap-2.5 transition transform hover:-translate-y-0.5">
                     <i class="fa-solid fa-rocket text-yellow-300"></i>
-                    <span x-text="lang === 'ar' ? 'طلب نظام مماثل' : 'Request Similar System'"></span>
+                    <span x-text="lang === 'ar' ? 'طلب نظام مماثل' : 'Request Similar System'">Request Similar System</span>
                 </a>
 
                 <!-- Live Preview Button -->
@@ -251,14 +254,14 @@
                    x-show="currentProject.liveUrl"
                    class="bg-white hover:bg-slate-50 border border-slate-200 text-slate-700 font-bold text-sm sm:text-base px-6 py-3.5 rounded-xl transition shadow-sm flex items-center gap-2">
                     <i class="fa-solid fa-up-right-from-square text-emerald-600"></i>
-                    <span x-text="lang === 'ar' ? 'زيارة الموقع' : 'Live Preview'"></span>
+                    <span x-text="lang === 'ar' ? 'زيارة الموقع' : 'Live Preview'">Live Preview</span>
                 </a>
 
                 <!-- Preview Screenshots Button -->
                 <button @click="openLightbox(currentProject.heroImage)"
                         class="bg-white hover:bg-slate-50 border border-slate-200 text-slate-700 font-bold text-sm sm:text-base px-5 py-3.5 rounded-xl transition shadow-sm flex items-center gap-2">
                     <i class="fa-solid fa-eye text-brand-600"></i>
-                    <span x-text="lang === 'ar' ? 'معاينة الشاشات' : 'Preview Screenshots'"></span>
+                    <span x-text="lang === 'ar' ? 'معاينة الشاشات' : 'Preview Screenshots'">Preview Screenshots</span>
                 </button>
             </div>
 
@@ -292,7 +295,7 @@
                     <div class="absolute inset-0 bg-slate-900/30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
                         <span class="bg-brand-600 text-white font-bold text-xs px-4 py-2 rounded-xl shadow-lg backdrop-blur-md flex items-center gap-2">
                             <i class="fa-solid fa-magnifying-glass-plus"></i>
-                            <span x-text="lang === 'ar' ? 'انقر لتكبير الصورة الكاملة' : 'Click to View Fullsize'"></span>
+                            <span x-text="lang === 'ar' ? 'انقر لتكبير الصورة الكاملة' : 'Click to View Fullsize'">Click to View Fullsize</span>
                         </span>
                     </div>
                 </div>
@@ -306,12 +309,12 @@
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-200/80 pb-6">
             <div>
                 <span class="text-brand-700 font-extrabold text-xs uppercase tracking-widest bg-brand-50 border border-brand-200 px-3 py-1 rounded-md"
-                      x-text="lang === 'ar' ? 'معرض الواجهات الشامل' : 'System UI Showcase'"></span>
+                      x-text="lang === 'ar' ? 'معرض الواجهات الشامل' : 'System UI Showcase'">System UI Showcase</span>
                 <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-3"
-                    x-text="lang === 'ar' ? 'شاشات ولوحات تحكم النظام' : 'Dashboard & Subsystem Captures'"></h2>
+                    x-text="lang === 'ar' ? 'شاشات ولوحات تحكم النظام' : 'Dashboard & Subsystem Captures'">Dashboard & Subsystem Captures</h2>
             </div>
             <p class="text-slate-600 text-xs sm:text-sm max-w-md"
-               x-text="lang === 'ar' ? 'اضغط على أي صورة لفتحها وحجمها الكامل واستعراض التفاصيل البرمجية.' : 'Click on any dashboard screen to open high-resolution lightbox view.'"></p>
+               x-text="lang === 'ar' ? 'اضغط على أي صورة لفتحها وحجمها الكامل واستعراض التفاصيل البرمجية.' : 'Click on any dashboard screen to open high-resolution lightbox view.'">Click on any dashboard screen to open high-resolution lightbox view.</p>
         </div>
 
         <!-- Screenshots Grid -->
@@ -323,6 +326,8 @@
                     <div class="h-48 sm:h-56 bg-slate-100 overflow-hidden relative">
                         <img :src="screen.img" 
                              :alt="screen.title.en" 
+                             loading="lazy"
+                             decoding="async"
                              class="w-full h-full object-cover object-top transition duration-500 group-hover:scale-105">
                         
                         <div class="absolute inset-0 bg-gradient-to-t from-slate-900/60 via-transparent to-transparent opacity-80 group-hover:opacity-40 transition"></div>
@@ -353,17 +358,17 @@
             </div>
             
             <span class="block text-xs font-extrabold uppercase tracking-widest text-red-600"
-                  x-text="lang === 'ar' ? 'التحدي البرمجي قبل النظام' : 'The Engineering Challenge'"></span>
+                  x-text="lang === 'ar' ? 'التحدي البرمجي قبل النظام' : 'The Engineering Challenge'">The Engineering Challenge</span>
 
             <h3 class="text-xl font-extrabold text-slate-900"
-                x-text="lang === 'ar' ? 'مشاكل وسيناريو العمل السابق' : 'Problem Statement & Friction'"></h3>
+                x-text="lang === 'ar' ? 'مشاكل وسيناريو العمل السابق' : 'Problem Statement & Friction'">Problem Statement & Friction</h3>
 
             <p class="text-slate-600 text-sm leading-relaxed"
                x-text="lang === 'ar' ? currentProject.challenge.ar : currentProject.challenge.en"></p>
 
             <div class="pt-2 border-t border-slate-100 flex items-center gap-2 text-xs text-red-600 font-semibold">
                 <i class="fa-solid fa-circle-xmark"></i>
-                <span x-text="lang === 'ar' ? 'بطء التشغيل وفقدان البيانات والتقارير' : 'Manual bottleneck & data lag'"></span>
+                <span x-text="lang === 'ar' ? 'بطء التشغيل وفقدان البيانات والتقارير' : 'Manual bottleneck & data lag'">Manual bottleneck & data lag</span>
             </div>
         </div>
 
@@ -374,17 +379,17 @@
             </div>
 
             <span class="block text-xs font-extrabold uppercase tracking-widest text-brand-600"
-                  x-text="lang === 'ar' ? 'الحل البرمجي من DevHubIT' : 'DevHubIT Engineering Solution'"></span>
+                  x-text="lang === 'ar' ? 'الحل البرمجي من DevHubIT' : 'DevHubIT Engineering Solution'">DevHubIT Engineering Solution</span>
 
             <h3 class="text-xl font-extrabold text-slate-900"
-                x-text="lang === 'ar' ? 'معمارية وأداء النظام السحابي' : 'Architecture & Optimizations'"></h3>
+                x-text="lang === 'ar' ? 'معمارية وأداء النظام السحابي' : 'Architecture & Optimizations'">Architecture & Optimizations</h3>
 
             <p class="text-slate-600 text-sm leading-relaxed"
                x-text="lang === 'ar' ? currentProject.solution.ar : currentProject.solution.en"></p>
 
             <div class="pt-2 border-t border-slate-100 flex items-center gap-2 text-xs text-brand-600 font-semibold">
                 <i class="fa-solid fa-bolt"></i>
-                <span x-text="lang === 'ar' ? 'استجابة فائقة وقواعد بيانات عالية الكفاءة' : 'Sub-millisecond query execution'"></span>
+                <span x-text="lang === 'ar' ? 'استجابة فائقة وقواعد بيانات عالية الكفاءة' : 'Sub-millisecond query execution'">Sub-millisecond query execution</span>
             </div>
         </div>
 
@@ -395,10 +400,10 @@
             </div>
 
             <span class="block text-xs font-extrabold uppercase tracking-widest text-emerald-600"
-                  x-text="lang === 'ar' ? 'مميزات النظام الرئيسية' : 'Key System Features'"></span>
+                  x-text="lang === 'ar' ? 'مميزات النظام الرئيسية' : 'Key System Features'">Key System Features</span>
 
             <h3 class="text-xl font-extrabold text-slate-900"
-                x-text="lang === 'ar' ? 'أبرز الوحدات والوظائف' : 'Core System Capabilities'"></h3>
+                x-text="lang === 'ar' ? 'أبرز الوحدات والوظائف' : 'Core System Capabilities'">Core System Capabilities</h3>
 
             <ul class="space-y-3 text-xs sm:text-sm text-slate-600">
                 <template x-for="(feat, idx) in currentProject.features" :key="idx">
@@ -416,7 +421,7 @@
     <section class="bg-white border border-slate-200/80 rounded-3xl p-8 sm:p-10 flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl shadow-slate-200/60" data-aos="zoom-in">
         <div class="space-y-2 text-center md:text-start">
             <span class="text-xs font-extrabold text-brand-600 uppercase tracking-widest"
-                  x-text="lang === 'ar' ? 'استكشف دراسة الحالة التالية' : 'Explore Next Case Study'"></span>
+                  x-text="lang === 'ar' ? 'استكشف دراسة الحالة التالية' : 'Explore Next Case Study'">Explore Next Case Study</span>
             <h3 class="text-2xl font-black text-slate-900"
                 x-text="lang === 'ar' ? nextProject.title.ar : nextProject.title.en"></h3>
             <p class="text-slate-500 text-xs sm:text-sm"
@@ -425,7 +430,7 @@
 
         <button @click="switchProject(nextSlug)" 
                 class="bg-slate-100 hover:bg-brand-600 hover:text-white text-slate-800 font-bold text-sm px-6 py-3.5 rounded-xl border border-slate-200 hover:border-brand-500 transition flex items-center gap-3 group">
-            <span x-text="lang === 'ar' ? 'عرض دراسة الحالة التالية' : 'View Next Case Study'"></span>
+            <span x-text="lang === 'ar' ? 'عرض دراسة الحالة التالية' : 'View Next Case Study'">View Next Case Study</span>
             <i class="fa-solid" :class="lang === 'ar' ? 'fa-arrow-left group-hover:-translate-x-1' : 'fa-arrow-right group-hover:translate-x-1' + ' transition-transform'"></i>
         </button>
     </section>
@@ -434,20 +439,20 @@
     <section class="relative rounded-3xl overflow-hidden bg-gradient-to-r from-brand-600 via-brand-700 to-brand-800 p-8 sm:p-12 text-center space-y-6 shadow-2xl shadow-brand-600/25" data-aos="fade-up">
         <div class="max-w-2xl mx-auto space-y-4 relative z-10">
             <span class="inline-block bg-white/20 text-white border border-white/30 px-4 py-1.5 rounded-full text-xs font-extrabold"
-                  x-text="lang === 'ar' ? '⚡ هل تحتاج لنظام سحابي بنفس الجودة والإتقان؟' : '⚡ Need a High-Performance Software System?'"></span>
+                  x-text="lang === 'ar' ? '⚡ هل تحتاج لنظام سحابي بنفس الجودة والإتقان؟' : '⚡ Need a High-Performance Software System?'">⚡ Need a High-Performance Software System?</span>
             
             <h2 class="text-2xl sm:text-4xl font-black text-white leading-snug"
-                x-text="lang === 'ar' ? 'فريق DevHubIT جاهز لبناء حلولك البرمجية المخصصة' : 'DevHubIT Engineering Team is Ready to Build Your Solution'"></h2>
+                x-text="lang === 'ar' ? 'فريق DevHubIT جاهز لبناء حلولك البرمجية المخصصة' : 'DevHubIT Engineering Team is Ready to Build Your Solution'">DevHubIT Engineering Team is Ready to Build Your Solution</h2>
             
             <p class="text-brand-100 text-xs sm:text-sm leading-relaxed"
-               x-text="lang === 'ar' ? 'تواصل معنا مباشرة لنناقش تفاصيل متطلباتك، ونحدد أفضل معمارية قواعد بيانات وتقنيات تناسب حجم أعمالك.' : 'Contact us directly to discuss your requirements, system architecture, and launch timeline.'"></p>
+               x-text="lang === 'ar' ? 'تواصل معنا مباشرة لنناقش تفاصيل متطلباتك، ونحدد أفضل معمارية قواعد بيانات وتقنيات تناسب حجم أعمالك.' : 'Contact us directly to discuss your requirements, system architecture, and launch timeline.'">Contact us directly to discuss your requirements, system architecture, and launch timeline.</p>
             
             <div class="pt-4 flex flex-wrap justify-center gap-4">
                 <a href="https://wa.me/201555646040?text=السلام%20عليكم،%20حابب%20أستفسر%20عن%20تطوير%20نظام%20برمجي%20مخصص" 
                    target="_blank"
                    class="bg-emerald-500 hover:bg-emerald-400 text-white font-extrabold px-8 py-4 rounded-2xl shadow-xl shadow-emerald-900/30 flex items-center gap-3 transition transform hover:scale-105">
                     <i class="fa-brands fa-whatsapp text-2xl"></i>
-                    <span x-text="lang === 'ar' ? 'طلب استشارة فنية عبر الواتساب' : 'Request Technical Consultation'"></span>
+                    <span x-text="lang === 'ar' ? 'طلب استشارة فنية عبر الواتساب' : 'Request Technical Consultation'">Request Technical Consultation</span>
                 </a>
             </div>
         </div>
@@ -466,7 +471,7 @@
             <span>Dev<span class="text-blue-600 font-black">Hub</span><span class="bg-emerald-500/10 text-emerald-600 text-[10px] px-1 py-0.5 rounded font-black border border-emerald-500/20 ml-0.5">IT</span></span>
         </div>
         <p>©2026 DevHubIT Software & IT Solutions. All rights reserved.</p>
-        <a href="index.html#portfolio" class="text-slate-400 hover:text-brand-400 transition" x-text="lang === 'ar' ? 'معرض الأعمال الكامل' : 'All Case Studies'"></a>
+        <a href="index.html#portfolio" class="text-slate-400 hover:text-brand-400 transition" x-text="lang === 'ar' ? 'معرض الأعمال الكامل' : 'All Case Studies'">All Case Studies</a>
     </div>
 </footer>
 
@@ -483,7 +488,7 @@
      style="display: none;">
     
     <!-- Close Button -->
-    <button @click="closeLightbox()" class="absolute top-6 right-6 text-slate-400 hover:text-white bg-slate-900 border border-slate-700 w-12 h-12 rounded-2xl flex items-center justify-center text-xl shadow-2xl z-50">
+    <button @click="closeLightbox()" aria-label="Close image" class="absolute top-6 right-6 text-slate-400 hover:text-white bg-slate-900 border border-slate-700 w-12 h-12 rounded-2xl flex items-center justify-center text-xl shadow-2xl z-50">
         <i class="fa-solid fa-xmark"></i>
     </button>
 
@@ -540,21 +545,21 @@
                     },
                     urlDisplay: 'sokarey.com/erp',
                     liveUrl: 'https://sokarey.com',
-                    heroImage: 'img/Custom ERP & Enterprise Management System/WhatsApp Image 2026-08-06 at 5.23.13 PM.jpeg',
+                    heroImage: 'img/projects/el-sokkary-erp/dashboard.webp',
                     techStack: ['Enterprise ERP System', 'Financial Dashboards', 'Shareholder Equity Management', 'Real-Time Executive Reporting'],
                     gallery: [
                         {
-                            img: 'img/Custom ERP & Enterprise Management System/WhatsApp Image 2026-08-06 at 5.23.13 PM.jpeg',
+                            img: 'img/projects/el-sokkary-erp/dashboard.webp',
                             title: { ar: 'لوحة التحكم الرئيسية للمنظومة المالية', en: 'Financial Executive Dashboard' },
                             desc: { ar: 'نظرة عامة على التدفقات المالية والتحصيلات وأداء المساهمين.', en: 'Comprehensive overview of cash flows, collection metrics, and shareholder equity.' }
                         },
                         {
-                            img: 'img/Custom ERP & Enterprise Management System/WhatsApp Image 2026-08-06 at 5.23.13 PM (1).jpeg',
+                            img: 'img/projects/el-sokkary-erp/shareholders.webp',
                             title: { ar: 'إدارة أرباح وحسابات المساهمين', en: 'Shareholder Equity Ledger' },
                             desc: { ar: 'تتبع نسب الأرباح والتوزيعات السنوية بدقة متناهية.', en: 'Detailed shareholder dividend distributions, ledger history, and equity tracking.' }
                         },
                         {
-                            img: 'img/Custom ERP & Enterprise Management System/WhatsApp Image 2026-08-06 at 5.23.13 PM (3).jpeg',
+                            img: 'img/projects/el-sokkary-erp/billing.webp',
                             title: { ar: 'دورة التحصيل والفواتير الذكية', en: 'Billing & Collection Tracking' },
                             desc: { ar: 'أتمتة متابعة الفواتير والأقساط وتوليد الإشعارات المالية.', en: 'Automated billing cycles, installment schedule tracking, and payment receipts.' }
                         }
@@ -599,26 +604,26 @@
                     },
                     urlDisplay: 'gym.capmahmoud.com/dashboard',
                     liveUrl: 'https://gym.capmahmoud.com',
-                    heroImage: 'img/gym/FireShot Capture 008 - View Trainee - [127.0.0.1].png',
+                    heroImage: 'img/projects/gym-management/trainee.webp',
                     techStack: ['Operations Management', 'Trainee Tracking', 'Custom Program Builder', 'Interactive Dashboards'],
                     gallery: [
                         {
-                            img: 'img/gym/FireShot Capture 008 - View Trainee - [127.0.0.1].png',
+                            img: 'img/projects/gym-management/trainee.webp',
                             title: { ar: 'ملف المتدرب وسجل القياسات', en: 'Trainee Profile & Metrics' },
                             desc: { ar: 'متابعة نسبة الدهون والوزن والكتلة العضلية مع تتبع التطور.', en: 'Comprehensive trainee profile with body fat %, muscle mass, and metric progression logs.' }
                         },
                         {
-                            img: 'img/gym/FireShot Capture 006 - My Workout Program - [127.0.0.1].png',
+                            img: 'img/projects/gym-management/workout-program.webp',
                             title: { ar: 'برنامج التمارين التفاعلي', en: 'Personalized Workout Program' },
                             desc: { ar: 'عرض التمارين والمجموعات والملاحظات اليومية الخاصة بالمتدرب.', en: 'Interactive daily workout routine view with targeted sets, reps, and exercise notes.' }
                         },
                         {
-                            img: 'img/gym/FireShot Capture 007 - My Nutrition Plan - [127.0.0.1].png',
+                            img: 'img/projects/gym-management/nutrition-plan.webp',
                             title: { ar: 'خطة التغذية والوجبات', en: 'Custom Nutrition & Diet Plan' },
                             desc: { ar: 'جدول الوجبات السعرات الحرارية المقسمة حسب الأهداف البدنية.', en: 'Structured meal plans with calorie & macronutrient splits tailored to trainee goals.' }
                         },
                         {
-                            img: 'img/gym/FireShot Capture 003 - Create Workout Plan - [127.0.0.1].png',
+                            img: 'img/projects/gym-management/create-workout.webp',
                             title: { ar: 'منشئ الخطط التدريبية (Workout Builder)', en: 'Interactive Plan Builder' },
                             desc: { ar: 'لوحة تحكم المدرب لإعداد التمارين وربط الفيديوهات والتكرارات.', en: 'Trainer portal composer to build custom daily exercises and media links.' }
                         }
@@ -664,16 +669,16 @@
                     },
                     urlDisplay: 'efento.io/analytics',
                     liveUrl: 'https://efento.io',
-                    heroImage: 'img/photo-1531482615713-2afd69097998.jpg',
+                    heroImage: 'img/projects/efento-iot/analytics.webp',
                     techStack: ['Real-Time Data Engine', 'Interactive Charts', 'Automated Alert System', 'Environmental Telemetry'],
                     gallery: [
                         {
-                            img: 'img/photo-1531482615713-2afd69097998.jpg',
+                            img: 'img/projects/efento-iot/analytics.webp',
                             title: { ar: 'لوحة التحكم والمؤشرات الحية', en: 'Telemetry Dashboard' },
                             desc: { ar: 'قراءات مباشرة للحساسات البيئية مع التحليل الفوري.', en: 'Real-time telemetry feeds with instant threshold evaluation.' }
                         },
                         {
-                            img: 'img/photo-1451187580459-43490279c0fa.jpg',
+                            img: 'img/projects/efento-iot/network.webp',
                             title: { ar: 'محرك التنبيهات والرسوم البيانية', en: 'Alert Engine & Trend Charts' },
                             desc: { ar: 'عرض المخططات البيانية وتنبيهات التغير البيئي.', en: 'Interactive trend visualization and automated multi-channel notifications.' }
                         }
@@ -718,21 +723,21 @@
                     },
                     urlDisplay: 'vitazoneeg.com',
                     liveUrl: 'https://vitazoneeg.com',
-                    heroImage: 'img/vitazone/screencapture-vitazonei-eg-2026-08-05-14_00_26.png',
+                    heroImage: 'img/projects/vitazone-store/home.webp',
                     techStack: ['Digital Commerce', 'Inventory Management', 'Streamlined Checkout', 'High-Speed Data Engine'],
                     gallery: [
                         {
-                            img: 'img/vitazone/screencapture-vitazonei-eg-2026-08-05-14_00_26.png',
+                            img: 'img/projects/vitazone-store/home.webp',
                             title: { ar: 'الواجهة الرئيسية والمنتجات', en: 'Storefront Homepage' },
                             desc: { ar: 'استعراض أفضل المكملات الغذائية والعروض.', en: 'Displaying top featured supplements, flash deals, and popular categories.' }
                         },
                         {
-                            img: 'img/vitazone/screencapture-vitazonei-eg-compare-2026-08-05-14_03_19.png',
+                            img: 'img/projects/vitazone-store/compare.webp',
                             title: { ar: 'مقارنة المنتجات والمكونات', en: 'Supplement Comparison Engine' },
                             desc: { ar: 'مقارنة تفصيلية للمكونات والقيم الغذائية للعملاء.', en: 'Detailed breakdown comparing nutrition specs and active ingredients.' }
                         },
                         {
-                            img: 'img/vitazone/screencapture-vitazonei-eg-category-2026-08-05-14_01_32.png',
+                            img: 'img/projects/vitazone-store/category.webp',
                             title: { ar: 'دليل الفئات والتصفية', en: 'Category Directory & Filter' },
                             desc: { ar: 'تصفية سريعة حسب الأهداف الرياضية والعلامات التجارية.', en: 'Fast filter by fitness goals, brands, and product forms.' }
                         }
@@ -777,21 +782,21 @@
                     },
                     urlDisplay: 'atech-automation.com',
                     liveUrl: 'https://atech-automation.com',
-                    heroImage: 'img/atech/screencapture-atech-automation-2026-08-05-13_55_25.png',
+                    heroImage: 'img/projects/atech-automation/home.webp',
                     techStack: ['Industrial Tech Portal', 'Corporate Identity', 'Interactive Layout', 'Secure Infrastructure'],
                     gallery: [
                         {
-                            img: 'img/atech/screencapture-atech-automation-2026-08-05-13_55_25.png',
+                            img: 'img/projects/atech-automation/home.webp',
                             title: { ar: 'الواجهة الرئيسية والخدمات', en: 'Homepage & Solutions' },
                             desc: { ar: 'استعراض خدمات التحكم الآلي وأنظمة المباني الذكية.', en: 'Full showcase of industrial automation & smart building control systems.' }
                         },
                         {
-                            img: 'img/atech/screencapture-atech-automation-projects-2026-08-05-13_56_21.png',
+                            img: 'img/projects/atech-automation/projects.webp',
                             title: { ar: 'معرض المشاريع المنفذة', en: 'Engineering Projects' },
                             desc: { ar: 'استعراض المشاريع الكبرى كفندق الماسة والمستشفيات.', en: 'Landmark project implementations including Massa Hotel & medical complexes.' }
                         },
                         {
-                            img: 'img/atech/screencapture-atech-automation-blog-discover-schneider-ecostruxure-building-operation-bms-system-2026-08-05-13_57_21.png',
+                            img: 'img/projects/atech-automation/blog-bms.webp',
                             title: { ar: 'المدونة الهندسية المتخصصة', en: 'BMS Technical Blog' },
                             desc: { ar: 'مقالات تقنية تفصيلية لشروحات أنظمة BMS والتحكم.', en: 'In-depth engineering articles on Schneider EcoStruxure & BMS architecture.' }
                         }
@@ -837,21 +842,21 @@
                     },
                     urlDisplay: 'rowadsurvey-sa.com',
                     liveUrl: 'https://rowadsurvey-sa.com',
-                    heroImage: 'img/rowad/screencapture-rowadsurvey-sa-2026-08-05-13_43_39.png',
+                    heroImage: 'img/projects/rowad-survey/home.webp',
                     techStack: ['Equipment Catalog', 'Engineering Services', 'Modern UX', 'Interactive Product Showcase'],
                     gallery: [
                         {
-                            img: 'img/rowad/screencapture-rowadsurvey-sa-2026-08-05-13_43_39.png',
+                            img: 'img/projects/rowad-survey/home.webp',
                             title: { ar: 'الواجهة الرئيسية والمنتجات', en: 'Homepage & Top Categories' },
                             desc: { ar: 'استعراض أجهزة الـ GPS والـ Total Station والمستويات الضوئية.', en: 'Highlighting GPS RTK receivers, total stations, and auto-levels.' }
                         },
                         {
-                            img: 'img/rowad/screencapture-rowadsurvey-sa-product-a30-auto-level-2026-08-05-13_45_05.png',
+                            img: 'img/projects/rowad-survey/product.webp',
                             title: { ar: 'تفاصيل الجهاز والمواصفات الفنية', en: 'Product Specs Datasheet' },
                             desc: { ar: 'صفحة منتج تفصيلية مع إمكانية تحميل الدليل الفني وطلب التسعيرة.', en: 'Comprehensive device datasheet with technical specs & instant quote request.' }
                         },
                         {
-                            img: 'img/rowad/screencapture-rowadsurvey-sa-blog-stonex-surveying-equipment-2026-08-05-13_50_50.png',
+                            img: 'img/projects/rowad-survey/blog.webp',
                             title: { ar: 'مدونة أجهزة المساحة والتقنيات', en: 'Geospatial Tech Insights' },
                             desc: { ar: 'شروحات أجهزة Stonex والتقنيات المساحية الحديثة.', en: 'Technical guides on Stonex GPS systems and surveying precision.' }
                         }
@@ -896,16 +901,16 @@
                     },
                     urlDisplay: 'econce.com',
                     liveUrl: 'https://qudraegypt.com',
-                    heroImage: 'img/qudra/screencapture-qudraegypt-2026-08-05-13_34_32.png',
+                    heroImage: 'img/projects/econce-portal/home.webp',
                     techStack: ['Corporate Web Presence', 'Clean Architecture', 'Responsive Layout', 'Interactive Systems'],
                     gallery: [
                         {
-                            img: 'img/qudra/screencapture-qudraegypt-2026-08-05-13_34_32.png',
+                            img: 'img/projects/econce-portal/home.webp',
                             title: { ar: 'الواجهة الرئيسية والخدمات', en: 'Homepage & Core Services' },
                             desc: { ar: 'عرض الخدمات المؤسسية والرؤية الاستراتيجية للشركة.', en: 'Strategic corporate offerings and key enterprise capabilities.' }
                         },
                         {
-                            img: 'img/qudra/screencapture-qudraegypt-about-2026-08-05-13_34_55.png',
+                            img: 'img/projects/econce-portal/about.webp',
                             title: { ar: 'صفحة عن الشركة والخبرات', en: 'Corporate Identity & Heritage' },
                             desc: { ar: 'استعراض الهيكل التنظيمي والشهادات والجودة.', en: 'Company heritage, certifications, and enterprise values.' }
                         }

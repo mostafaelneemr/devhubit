@@ -6,7 +6,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <!-- Primary SEO Title & Meta Description -->
-    <title x-text="lang === 'ar' ? 'ديف هب آي تي | أنظمة ERP مخصصة وحلول البرمجيات السحابية' : 'DevHubIT | Custom ERP Systems, Scalable Cloud & Enterprise Software Solutions'"></title>
+    <title x-text="lang === 'ar' ? 'ديف هب آي تي | أنظمة ERP مخصصة وحلول البرمجيات السحابية' : 'DevHubIT | Custom ERP Systems, Scalable Cloud & Enterprise Software Solutions'">DevHubIT | Custom ERP Systems, Scalable Cloud & Enterprise Software Solutions</title>
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+    <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
     <meta name="description" content="DevHubIT is a premier software engineering hub specializing in custom enterprise ERP systems, real-time IoT analytics dashboards, high-converting e-commerce platforms, and scalable web solutions.">
     <meta name="keywords" content="DevHubIT, Custom ERP Systems, Cloud Software Engineering, Enterprise Web Development, IoT Analytics Dashboards, Custom E-Commerce Platforms">
     <meta name="author" content="DevHubIT Engineering Team">
@@ -151,7 +154,7 @@
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 
     <!-- Alpine.js -->
-    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.1/dist/cdn.min.js"></script>
 
     <style>
         body {
@@ -197,11 +200,11 @@
             </div>
             <div class="flex items-center gap-4">
                 <span class="text-slate-400 hidden md:inline"
-                      x-text="lang === 'ar' ? 'تواصل مباشر:' : 'Direct Contact:'"></span>
+                      x-text="lang === 'ar' ? 'تواصل مباشر:' : 'Direct Contact:'">Direct Contact:</span>
                 <a href="https://wa.me/201555646040" target="_blank"
                    class="text-emerald-400 hover:text-emerald-300 font-bold flex items-center gap-1.5 animate-pulse">
                     <i class="fa-brands fa-whatsapp text-lg"></i>
-                    <span x-text="lang === 'ar' ? 'واتساب' : 'WhatsApp'"></span>
+                    <span x-text="lang === 'ar' ? 'واتساب' : 'WhatsApp'">WhatsApp</span>
                 </a>
             </div>
         </div>
@@ -220,16 +223,16 @@
 
             <nav class="hidden md:flex items-center gap-8 font-semibold text-slate-600 text-sm">
                 <a href="#about" class="hover:text-brand-600 transition"
-                   x-text="lang === 'ar' ? 'من نحن' : 'About Us'"></a>
+                   x-text="lang === 'ar' ? 'من نحن' : 'About Us'">About Us</a>
                 <a href="#services" class="hover:text-brand-600 transition"
-                   x-text="lang === 'ar' ? 'الخدمات' : 'Services'"></a>
+                   x-text="lang === 'ar' ? 'الخدمات' : 'Services'">Services</a>
                 <a href="#portfolio" class="hover:text-brand-600 transition"
-                   x-text="lang === 'ar' ? 'أعمالنا' : 'Portfolio'"></a>
+                   x-text="lang === 'ar' ? 'أعمالنا' : 'Portfolio'">Portfolio</a>
                 <a href="#pricing" class="hover:text-brand-600 transition"
-                   x-text="lang === 'ar' ? 'الباقات' : 'Pricing'"></a>
-                <a href="#blog" class="hover:text-brand-600 transition" x-text="lang === 'ar' ? 'المدونة' : 'Blog'"></a>
+                   x-text="lang === 'ar' ? 'الباقات' : 'Pricing'">Pricing</a>
+                <a href="#blog" class="hover:text-brand-600 transition" x-text="lang === 'ar' ? 'المدونة' : 'Blog'">Blog</a>
                 <a href="#contact" class="hover:text-brand-600 transition"
-                   x-text="lang === 'ar' ? 'تواصل معنا' : 'Contact Us'"></a>
+                   x-text="lang === 'ar' ? 'تواصل معنا' : 'Contact Us'">Contact Us</a>
             </nav>
 
             <div class="flex items-center gap-3">
@@ -237,12 +240,12 @@
                 <button @click="lang = (lang === 'ar' ? 'en' : 'ar')"
                         class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-bold text-slate-700 hover:bg-slate-100 transition">
                     <i class="fa-solid fa-globe text-brand-600"></i>
-                    <span x-text="lang === 'ar' ? 'English' : 'عربي'"></span>
+                    <span x-text="lang === 'ar' ? 'English' : 'عربي'">عربي</span>
                 </button>
 
                 <a href="#contact"
                    class="bg-brand-600 text-white px-4 py-2 rounded-xl font-bold text-sm shadow-lg shadow-brand-500/20 hover:bg-brand-700 transition"
-                   x-text="lang === 'ar' ? 'طلب استشارة' : 'Consultation'"></a>
+                   x-text="lang === 'ar' ? 'طلب استشارة' : 'Consultation'">Consultation</a>
             </div>
         </div>
     </header>
@@ -265,7 +268,7 @@
                 <a href="https://wa.me/201555646040" target="_blank"
                    class="bg-emerald-600 hover:bg-emerald-700 text-white px-7 py-4 rounded-xl font-bold text-base shadow-lg shadow-emerald-600/25 flex items-center gap-2 transition">
                     <i class="fa-brands fa-whatsapp text-xl"></i>
-                    <span x-text="lang === 'ar' ? 'تواصل عبر الواتساب' : 'WhatsApp Us'"></span>
+                    <span x-text="lang === 'ar' ? 'تواصل عبر الواتساب' : 'WhatsApp Us'">WhatsApp Us</span>
                 </a>
                 <a href="#pricing"
                    class="bg-white border border-slate-200 hover:bg-slate-50 text-slate-700 px-7 py-4 rounded-xl font-bold text-base transition shadow-sm"
@@ -307,21 +310,21 @@
         <div class="grid md:grid-cols-2 gap-12 items-center">
             <div class="space-y-6" data-aos="fade-right">
                     <span class="text-brand-600 font-bold text-xs uppercase tracking-wider bg-brand-50 px-3 py-1 rounded-md"
-                          x-text="lang === 'ar' ? 'عن DevHubIT' : 'About DevHubIT'"></span>
+                          x-text="lang === 'ar' ? 'عن DevHubIT' : 'About DevHubIT'">About DevHubIT</span>
                 <h2 class="text-3xl font-bold text-slate-900 leading-snug"
-                    x-text="lang === 'ar' ? 'نبني لك أنظمة برمجية تتوسع وتضيف قيمة حقيقية لأعمالك' : 'We build scalable digital systems that drive real business value'"></h2>
+                    x-text="lang === 'ar' ? 'نبني لك أنظمة برمجية تتوسع وتضيف قيمة حقيقية لأعمالك' : 'We build scalable digital systems that drive real business value'">We build scalable digital systems that drive real business value</h2>
                 <p class="text-slate-600 leading-relaxed text-sm"
-                   x-text="lang === 'ar' ? 'ديف هب آي تي (DevHubIT) هي مركز هندسي متخصص في البرمجيات وحلول تكنولوجيا المعلومات. نركز على معالجة التحديات البرمجية المعقدة وبناء لوحات التحكم المخصصة بمهارة عالية، مع إيلاء أهمية قصوى للأمان وهيكلة قواعد البيانات لتتحمل آلاف العمليات اليومية بكفاءة.' : 'DevHubIT is the engineering hub for scalable software & IT solutions. We solve complex engineering challenges and build custom management platforms with a strong focus on security, high performance, and robust cloud infrastructure.'"></p>
+                   x-text="lang === 'ar' ? 'ديف هب آي تي (DevHubIT) هي مركز هندسي متخصص في البرمجيات وحلول تكنولوجيا المعلومات. نركز على معالجة التحديات البرمجية المعقدة وبناء لوحات التحكم المخصصة بمهارة عالية، مع إيلاء أهمية قصوى للأمان وهيكلة قواعد البيانات لتتحمل آلاف العمليات اليومية بكفاءة.' : 'DevHubIT is the engineering hub for scalable software & IT solutions. We solve complex engineering challenges and build custom management platforms with a strong focus on security, high performance, and robust cloud infrastructure.'">DevHubIT is the engineering hub for scalable software & IT solutions. We solve complex engineering challenges and build custom management platforms with a strong focus on security, high performance, and robust cloud infrastructure.</p>
                 <div class="grid grid-cols-2 gap-4 pt-2">
                     <div class="bg-slate-50 p-5 rounded-2xl border border-slate-100">
                         <span class="block text-3xl font-extrabold text-brand-600 mb-1">+100%</span>
                         <span class="text-xs text-slate-500 font-semibold"
-                              x-text="lang === 'ar' ? 'كود مخصص ونظيف' : 'Clean & Custom Code'"></span>
+                              x-text="lang === 'ar' ? 'كود مخصص ونظيف' : 'Clean & Custom Code'">Clean & Custom Code</span>
                     </div>
                     <div class="bg-slate-50 p-5 rounded-2xl border border-slate-100">
                         <span class="block text-3xl font-extrabold text-brand-600 mb-1">24/7</span>
                         <span class="text-xs text-slate-500 font-semibold"
-                              x-text="lang === 'ar' ? 'استقرار ودعم تقني' : 'Stability & Support'"></span>
+                              x-text="lang === 'ar' ? 'استقرار ودعم تقني' : 'Stability & Support'">Stability & Support</span>
                     </div>
                 </div>
             </div>
@@ -329,7 +332,7 @@
             <div class="bg-white text-slate-800 rounded-3xl p-8 border border-slate-200/80 shadow-xl shadow-slate-200/60"
                  data-aos="fade-left">
                 <h3 class="text-xl font-bold mb-6 text-brand-600"
-                    x-text="lang === 'ar' ? 'لماذا نعد الخيار الأفضل لمشروعك؟' : 'Why Choose DevHubIT?'"></h3>
+                    x-text="lang === 'ar' ? 'لماذا نعد الخيار الأفضل لمشروعك؟' : 'Why Choose DevHubIT?'">Why Choose DevHubIT?</h3>
                 <ul class="space-y-5 text-sm text-slate-600">
                     <li class="flex items-start gap-3">
                         <i class="fa-solid fa-circle-check text-emerald-500 text-lg mt-0.5"></i>
@@ -363,12 +366,12 @@
         <div class="text-center max-w-3xl mx-auto mb-10" data-aos="fade-up">
             <span class="inline-flex items-center gap-2 text-brand-700 font-bold text-xs uppercase tracking-widest bg-brand-100/80 border border-brand-200 px-4 py-1.5 rounded-full shadow-sm">
                 <i class="fa-solid fa-microchip text-brand-600"></i>
-                <span x-text="lang === 'ar' ? 'خدمات DevHubIT' : 'DevHubIT Services'"></span>
+                <span x-text="lang === 'ar' ? 'خدمات DevHubIT' : 'DevHubIT Services'">DevHubIT Services</span>
             </span>
             <h2 class="text-3xl lg:text-5xl font-black mt-4 mb-4 text-slate-900 tracking-tight leading-tight"
-                x-text="lang === 'ar' ? 'حلول برمجية هندسية تُصنع للتوسع' : 'Engineered Software Solutions Built to Scale'"></h2>
+                x-text="lang === 'ar' ? 'حلول برمجية هندسية تُصنع للتوسع' : 'Engineered Software Solutions Built to Scale'">Engineered Software Solutions Built to Scale</h2>
             <p class="text-slate-600 text-base leading-relaxed"
-               x-text="lang === 'ar' ? 'اختر الخدمة التي تحتاجها لتواصل معنا مباشرة عبر الواتساب وبدء التنفيذ.' : 'Select a service to contact us directly via WhatsApp and start your project.'"></p>
+               x-text="lang === 'ar' ? 'اختر الخدمة التي تحتاجها لتواصل معنا مباشرة عبر الواتساب وبدء التنفيذ.' : 'Select a service to contact us directly via WhatsApp and start your project.'">Select a service to contact us directly via WhatsApp and start your project.</p>
         </div>
 
         <!-- Filter Tabs -->
@@ -376,22 +379,22 @@
             <button @click="activeTab = 'all'"
                     :class="activeTab === 'all' ? 'bg-brand-600 text-white shadow-lg shadow-brand-600/25 border-brand-500' : 'bg-white text-slate-600 border-slate-200 hover:text-brand-600 hover:border-brand-300 shadow-sm'"
                     class="px-5 py-2.5 rounded-xl font-bold text-xs transition-all duration-300 border">
-                <span x-text="lang === 'ar' ? 'جميع الخدمات' : 'All Services'"></span>
+                <span x-text="lang === 'ar' ? 'جميع الخدمات' : 'All Services'">All Services</span>
             </button>
             <button @click="activeTab = 'systems'"
                     :class="activeTab === 'systems' ? 'bg-brand-600 text-white shadow-lg shadow-brand-600/25 border-brand-500' : 'bg-white text-slate-600 border-slate-200 hover:text-brand-600 hover:border-brand-300 shadow-sm'"
                     class="px-5 py-2.5 rounded-xl font-bold text-xs transition-all duration-300 border">
-                <span x-text="lang === 'ar' ? 'تطوير الأنظمة والويب' : 'Web & Systems'"></span>
+                <span x-text="lang === 'ar' ? 'تطوير الأنظمة والويب' : 'Web & Systems'">Web & Systems</span>
             </button>
             <button @click="activeTab = 'cloud'"
                     :class="activeTab === 'cloud' ? 'bg-brand-600 text-white shadow-lg shadow-brand-600/25 border-brand-500' : 'bg-white text-slate-600 border-slate-200 hover:text-brand-600 hover:border-brand-300 shadow-sm'"
                     class="px-5 py-2.5 rounded-xl font-bold text-xs transition-all duration-300 border">
-                <span x-text="lang === 'ar' ? 'السحابة والموبايل' : 'Mobile & Cloud'"></span>
+                <span x-text="lang === 'ar' ? 'السحابة والموبايل' : 'Mobile & Cloud'">Mobile & Cloud</span>
             </button>
             <button @click="activeTab = 'enterprise'"
                     :class="activeTab === 'enterprise' ? 'bg-brand-600 text-white shadow-lg shadow-brand-600/25 border-brand-500' : 'bg-white text-slate-600 border-slate-200 hover:text-brand-600 hover:border-brand-300 shadow-sm'"
                     class="px-5 py-2.5 rounded-xl font-bold text-xs transition-all duration-300 border">
-                <span x-text="lang === 'ar' ? 'أنظمة الشركات (ERP/CRM)' : 'Enterprise Solutions'"></span>
+                <span x-text="lang === 'ar' ? 'أنظمة الشركات (ERP/CRM)' : 'Enterprise Solutions'">Enterprise Solutions</span>
             </button>
         </div>
 
@@ -404,7 +407,7 @@
                x-show="activeTab === 'all' || activeTab === 'systems'" x-transition
                class="group relative min-h-[280px] rounded-2xl overflow-hidden bg-slate-900 border border-slate-200/80 hover:border-brand-500/60 transition-all duration-500 hover:-translate-y-1.5 hover:shadow-xl hover:shadow-brand-500/15 flex flex-col justify-between p-6">
                 <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105 opacity-55 group-hover:opacity-70"
-                     style="background-image: url('img/photo-1555066931-4365d14bab8c.jpg');"></div>
+                     style="background-image: url('img/services/web-apps.webp');"></div>
                 <div class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/55 to-slate-950/25"></div>
 
                 <div class="relative z-10">
@@ -412,9 +415,9 @@
                         <i class="fa-solid fa-code"></i>
                     </div>
                     <h3 class="text-lg font-bold text-white mb-2"
-                        x-text="lang === 'ar' ? 'تطوير تطبيقات الويب' : 'Web Applications Development'"></h3>
+                        x-text="lang === 'ar' ? 'تطوير تطبيقات الويب' : 'Web Applications Development'">Web Applications Development</h3>
                     <p class="text-slate-200 text-xs leading-relaxed"
-                       x-text="lang === 'ar' ? 'تطوير أنظمة ويب سحابية مخصصة بالكامل لضمان السرعة والتوسع.' : 'Building scalable and custom high-performance web systems.'"></p>
+                       x-text="lang === 'ar' ? 'تطوير أنظمة ويب سحابية مخصصة بالكامل لضمان السرعة والتوسع.' : 'Building scalable and custom high-performance web systems.'">Building scalable and custom high-performance web systems.</p>
                 </div>
             </a>
 
@@ -424,7 +427,7 @@
                x-show="activeTab === 'all' || activeTab === 'cloud'" x-transition
                class="group relative min-h-[280px] rounded-2xl overflow-hidden bg-slate-900 border border-slate-200/80 hover:border-brand-500/60 transition-all duration-500 hover:-translate-y-1.5 hover:shadow-xl hover:shadow-brand-500/15 flex flex-col justify-between p-6">
                 <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105 opacity-55 group-hover:opacity-70"
-                     style="background-image: url('img/photo-1512941937669-90a1b58e7e9c.jpg');"></div>
+                     style="background-image: url('img/services/mobile-apps.webp');"></div>
                 <div class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/55 to-slate-950/25"></div>
 
                 <div class="relative z-10">
@@ -432,9 +435,9 @@
                         <i class="fa-solid fa-mobile-screen-button"></i>
                     </div>
                     <h3 class="text-lg font-bold text-white mb-2"
-                        x-text="lang === 'ar' ? 'تطبيقات الموبايل الذكية' : 'Mobile Applications Development'"></h3>
+                        x-text="lang === 'ar' ? 'تطبيقات الموبايل الذكية' : 'Mobile Applications Development'">Mobile Applications Development</h3>
                     <p class="text-slate-200 text-xs leading-relaxed"
-                       x-text="lang === 'ar' ? 'بناء تطبيقات متوافقة مع iOS وAndroid بتجربة استخدام سلسة.' : 'Developing cross-platform mobile applications for iOS and Android.'"></p>
+                       x-text="lang === 'ar' ? 'بناء تطبيقات متوافقة مع iOS وAndroid بتجربة استخدام سلسة.' : 'Developing cross-platform mobile applications for iOS and Android.'">Developing cross-platform mobile applications for iOS and Android.</p>
                 </div>
             </a>
 
@@ -444,7 +447,7 @@
                x-show="activeTab === 'all' || activeTab === 'systems'" x-transition
                class="group relative min-h-[280px] rounded-2xl overflow-hidden bg-slate-900 border border-slate-200/80 hover:border-brand-500/60 transition-all duration-500 hover:-translate-y-1.5 hover:shadow-xl hover:shadow-brand-500/15 flex flex-col justify-between p-6">
                 <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105 opacity-55 group-hover:opacity-70"
-                     style="background-image: url('img/photo-1581291518633-83b4ebd1d83e.jpg');"></div>
+                     style="background-image: url('img/services/ui-ux.webp');"></div>
                 <div class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/55 to-slate-950/25"></div>
 
                 <div class="relative z-10">
@@ -452,9 +455,9 @@
                         <i class="fa-solid fa-pen-ruler"></i>
                     </div>
                     <h3 class="text-lg font-bold text-white mb-2"
-                        x-text="lang === 'ar' ? 'تصميم واجهات وتجربة المستخدم' : 'UI/UX Design'"></h3>
+                        x-text="lang === 'ar' ? 'تصميم واجهات وتجربة المستخدم' : 'UI/UX Design'">UI/UX Design</h3>
                     <p class="text-slate-200 text-xs leading-relaxed"
-                       x-text="lang === 'ar' ? 'ابتكار واجهات تفاعلية تمتاز بالبساطة وتضمن رحلة مستخدم مريحة.' : 'Crafting user-centric and attractive interface designs.'"></p>
+                       x-text="lang === 'ar' ? 'ابتكار واجهات تفاعلية تمتاز بالبساطة وتضمن رحلة مستخدم مريحة.' : 'Crafting user-centric and attractive interface designs.'">Crafting user-centric and attractive interface designs.</p>
                 </div>
             </a>
 
@@ -464,7 +467,7 @@
                x-show="activeTab === 'all' || activeTab === 'enterprise'" x-transition
                class="group relative min-h-[280px] rounded-2xl overflow-hidden bg-slate-900 border border-slate-200/80 hover:border-brand-500/60 transition-all duration-500 hover:-translate-y-1.5 hover:shadow-xl hover:shadow-brand-500/15 flex flex-col justify-between p-6">
                 <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105 opacity-55 group-hover:opacity-70"
-                     style="background-image: url('img/photo-1460925895917-afdab827c52f.jpg');"></div>
+                     style="background-image: url('img/services/erp.webp');"></div>
                 <div class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/55 to-slate-950/25"></div>
 
                 <div class="relative z-10">
@@ -472,9 +475,9 @@
                         <i class="fa-solid fa-diagram-project"></i>
                     </div>
                     <h3 class="text-lg font-bold text-white mb-2"
-                        x-text="lang === 'ar' ? 'أنظمة إدارة الموارد (ERP)' : 'Custom ERP Systems'"></h3>
+                        x-text="lang === 'ar' ? 'أنظمة إدارة الموارد (ERP)' : 'Custom ERP Systems'">Custom ERP Systems</h3>
                     <p class="text-slate-200 text-xs leading-relaxed"
-                       x-text="lang === 'ar' ? 'أنظمة مخصصة لربط المبيعات والمخازن والمالية في لوحة قيادة واحدة.' : 'Custom Enterprise Resource Planning systems to centralize operations.'"></p>
+                       x-text="lang === 'ar' ? 'أنظمة مخصصة لربط المبيعات والمخازن والمالية في لوحة قيادة واحدة.' : 'Custom Enterprise Resource Planning systems to centralize operations.'">Custom Enterprise Resource Planning systems to centralize operations.</p>
                 </div>
             </a>
 
@@ -484,7 +487,7 @@
                x-show="activeTab === 'all' || activeTab === 'enterprise'" x-transition
                class="group relative min-h-[280px] rounded-2xl overflow-hidden bg-slate-900 border border-slate-200/80 hover:border-brand-500/60 transition-all duration-500 hover:-translate-y-1.5 hover:shadow-xl hover:shadow-brand-500/15 flex flex-col justify-between p-6">
                 <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105 opacity-55 group-hover:opacity-70"
-                     style="background-image: url('img/photo-1552664730-d307ca884978.jpg');"></div>
+                     style="background-image: url('img/services/crm.webp');"></div>
                 <div class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/55 to-slate-950/25"></div>
 
                 <div class="relative z-10">
@@ -492,9 +495,9 @@
                         <i class="fa-solid fa-users-gear"></i>
                     </div>
                     <h3 class="text-lg font-bold text-white mb-2"
-                        x-text="lang === 'ar' ? 'أنظمة إدارة العملاء (CRM)' : 'CRM Solutions'"></h3>
+                        x-text="lang === 'ar' ? 'أنظمة إدارة العملاء (CRM)' : 'CRM Solutions'">CRM Solutions</h3>
                     <p class="text-slate-200 text-xs leading-relaxed"
-                       x-text="lang === 'ar' ? 'لوحات متابعة المبيعات والعملاء لزيادة نسب التحويل وأتمتة التواصل.' : 'Tailored Customer Relationship Management platforms for sales tracking.'"></p>
+                       x-text="lang === 'ar' ? 'لوحات متابعة المبيعات والعملاء لزيادة نسب التحويل وأتمتة التواصل.' : 'Tailored Customer Relationship Management platforms for sales tracking.'">Tailored Customer Relationship Management platforms for sales tracking.</p>
                 </div>
             </a>
 
@@ -504,7 +507,7 @@
                x-show="activeTab === 'all' || activeTab === 'cloud'" x-transition
                class="group relative min-h-[280px] rounded-2xl overflow-hidden bg-slate-900 border border-slate-200/80 hover:border-brand-500/60 transition-all duration-500 hover:-translate-y-1.5 hover:shadow-xl hover:shadow-brand-500/15 flex flex-col justify-between p-6">
                 <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105 opacity-55 group-hover:opacity-70"
-                     style="background-image: url('img/photo-1451187580459-43490279c0fa.jpg');"></div>
+                     style="background-image: url('img/services/cloud.webp');"></div>
                 <div class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/55 to-slate-950/25"></div>
 
                 <div class="relative z-10">
@@ -512,9 +515,9 @@
                         <i class="fa-solid fa-cloud-arrow-up"></i>
                     </div>
                     <h3 class="text-lg font-bold text-white mb-2"
-                        x-text="lang === 'ar' ? 'الاستضافة والأنظمة السحابية' : 'Cloud Architecture & Hosting'"></h3>
+                        x-text="lang === 'ar' ? 'الاستضافة والأنظمة السحابية' : 'Cloud Architecture & Hosting'">Cloud Architecture & Hosting</h3>
                     <p class="text-slate-200 text-xs leading-relaxed"
-                       x-text="lang === 'ar' ? 'إعداد خوادم حماية عالية السرعة تضمن فتح النظام بسرعة بدون انقطاع.' : 'Deploying secure and high-availability cloud infrastructure.'"></p>
+                       x-text="lang === 'ar' ? 'إعداد خوادم حماية عالية السرعة تضمن فتح النظام بسرعة بدون انقطاع.' : 'Deploying secure and high-availability cloud infrastructure.'">Deploying secure and high-availability cloud infrastructure.</p>
                 </div>
             </a>
 
@@ -524,7 +527,7 @@
                x-show="activeTab === 'all' || activeTab === 'enterprise'" x-transition
                class="group relative min-h-[280px] rounded-2xl overflow-hidden bg-slate-900 border border-slate-200/80 hover:border-brand-500/60 transition-all duration-500 hover:-translate-y-1.5 hover:shadow-xl hover:shadow-brand-500/15 flex flex-col justify-between p-6">
                 <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105 opacity-55 group-hover:opacity-70"
-                     style="background-image: url('img/photo-1531482615713-2afd69097998.jpg');"></div>
+                     style="background-image: url('img/services/consulting.webp');"></div>
                 <div class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/55 to-slate-950/25"></div>
 
                 <div class="relative z-10">
@@ -532,9 +535,9 @@
                         <i class="fa-solid fa-chart-line"></i>
                     </div>
                     <h3 class="text-lg font-bold text-white mb-2"
-                        x-text="lang === 'ar' ? 'استشارات التحول الرقمي' : 'Digital Transformation Consulting'"></h3>
+                        x-text="lang === 'ar' ? 'استشارات التحول الرقمي' : 'Digital Transformation Consulting'">Digital Transformation Consulting</h3>
                     <p class="text-slate-200 text-xs leading-relaxed"
-                       x-text="lang === 'ar' ? 'تخطيط وتقييم البنية التقنية لشركتك لنقل العمليات إلى حلول أونلاين ذكية.' : 'Strategic technical advisory to help businesses modernize workflows.'"></p>
+                       x-text="lang === 'ar' ? 'تخطيط وتقييم البنية التقنية لشركتك لنقل العمليات إلى حلول أونلاين ذكية.' : 'Strategic technical advisory to help businesses modernize workflows.'">Strategic technical advisory to help businesses modernize workflows.</p>
                 </div>
             </a>
 
@@ -544,7 +547,7 @@
                x-show="activeTab === 'all' || activeTab === 'systems'" x-transition
                class="group relative min-h-[280px] rounded-2xl overflow-hidden bg-slate-900 border border-slate-200/80 hover:border-brand-500/60 transition-all duration-500 hover:-translate-y-1.5 hover:shadow-xl hover:shadow-brand-500/15 flex flex-col justify-between p-6">
                 <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105 opacity-55 group-hover:opacity-70"
-                     style="background-image: url('img/photo-1556742049-0a670fc8a5d7.jpg');"></div>
+                     style="background-image: url('img/projects/vitazone-store/card.webp');"></div>
                 <div class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/55 to-slate-950/25"></div>
 
                 <div class="relative z-10">
@@ -552,9 +555,9 @@
                         <i class="fa-solid fa-cart-shopping"></i>
                     </div>
                     <h3 class="text-lg font-bold text-white mb-2"
-                        x-text="lang === 'ar' ? 'تطوير المتاجر الإلكترونية' : 'Custom E-Commerce'"></h3>
+                        x-text="lang === 'ar' ? 'تطوير المتاجر الإلكترونية' : 'Custom E-Commerce'">Custom E-Commerce</h3>
                     <p class="text-slate-200 text-xs leading-relaxed"
-                       x-text="lang === 'ar' ? 'بناء منصات بيع إلكتروني متكاملة مع بوابات الدفع وشركات الشحن بسلاسة.' : 'Engineering custom e-commerce solutions integrated with payment gateways.'"></p>
+                       x-text="lang === 'ar' ? 'بناء منصات بيع إلكتروني متكاملة مع بوابات الدفع وشركات الشحن بسلاسة.' : 'Engineering custom e-commerce solutions integrated with payment gateways.'">Engineering custom e-commerce solutions integrated with payment gateways.</p>
                 </div>
             </a>
 
@@ -564,7 +567,7 @@
                x-show="activeTab === 'all' || activeTab === 'systems' || activeTab === 'cloud'" x-transition
                class="group relative min-h-[280px] rounded-2xl overflow-hidden bg-slate-900 border border-slate-200/80 hover:border-brand-500/60 transition-all duration-500 hover:-translate-y-1.5 hover:shadow-xl hover:shadow-brand-500/15 flex flex-col justify-between p-6">
                 <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105 opacity-55 group-hover:opacity-70"
-                     style="background-image: url('img/photo-1558494949-ef010cbdcc31.png');"></div>
+                     style="background-image: url('img/services/integrations.webp');"></div>
                 <div class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/55 to-slate-950/25"></div>
 
                 <div class="relative z-10">
@@ -572,9 +575,9 @@
                         <i class="fa-solid fa-network-wired"></i>
                     </div>
                     <h3 class="text-lg font-bold text-white mb-2"
-                        x-text="lang === 'ar' ? 'تطوير واجهات الربط والتناغم البرمجي' : 'Custom System Integrations'"></h3>
+                        x-text="lang === 'ar' ? 'تطوير واجهات الربط والتناغم البرمجي' : 'Custom System Integrations'">Custom System Integrations</h3>
                     <p class="text-slate-200 text-xs leading-relaxed"
-                       x-text="lang === 'ar' ? 'ربط أنظمتك بالخدمات الخارجية كبوابات الدفع وإرسال الإشعارات بآمان واحترافية.' : 'Connecting systems with third-party software, payment gateways, and enterprise services.'"></p>
+                       x-text="lang === 'ar' ? 'ربط أنظمتك بالخدمات الخارجية كبوابات الدفع وإرسال الإشعارات بآمان واحترافية.' : 'Connecting systems with third-party software, payment gateways, and enterprise services.'">Connecting systems with third-party software, payment gateways, and enterprise services.</p>
                 </div>
             </a>
 
@@ -588,11 +591,11 @@
         <!-- Header Section -->
         <div class="text-center max-w-2xl mx-auto mb-12" data-aos="fade-up">
             <span class="text-brand-600 font-extrabold text-xs uppercase tracking-widest bg-brand-100/70 border border-brand-200 px-4 py-1.5 rounded-full"
-                  x-text="lang === 'ar' ? 'معرض الأعمال ودراسات الحالة' : 'Featured Case Studies'"></span>
+                  x-text="lang === 'ar' ? 'معرض الأعمال ودراسات الحالة' : 'Featured Case Studies'">Featured Case Studies</span>
             <h2 class="text-3xl lg:text-4xl font-black text-slate-900 mt-4 mb-3"
-                x-text="lang === 'ar' ? 'نماذج من الأنظمة البرمجية التي طورناها' : 'Engineered Systems & Production Projects'"></h2>
+                x-text="lang === 'ar' ? 'نماذج من الأنظمة البرمجية التي طورناها' : 'Engineered Systems & Production Projects'">Engineered Systems & Production Projects</h2>
             <p class="text-slate-600 text-sm leading-relaxed"
-               x-text="lang === 'ar' ? 'اضغط على أي مشروع لاستكشاف دراسة الحالة الفنية، المعمارية السحابية، والتفاصيل التشغيلية.' : 'Click on any project card to view the complete technical case study, cloud architecture, and live UI captures.'"></p>
+               x-text="lang === 'ar' ? 'اضغط على أي مشروع لاستكشاف دراسة الحالة الفنية، المعمارية السحابية، والتفاصيل التشغيلية.' : 'Click on any project card to view the complete technical case study, cloud architecture, and live UI captures.'">Click on any project card to view the complete technical case study, cloud architecture, and live UI captures.</p>
         </div>
 
         <!-- Filter Tabs (Alpine.js State) -->
@@ -601,35 +604,35 @@
                     :class="activeProjectCategory === 'all' ? 'bg-brand-600 text-white shadow-md shadow-brand-600/20 border-brand-600' : 'bg-white text-slate-600 border border-slate-200 hover:bg-slate-50 hover:text-slate-900 shadow-sm'"
                     class="px-5 py-2.5 rounded-xl font-bold text-xs transition-all duration-300 border flex items-center gap-2 cursor-pointer">
                 <i class="fa-solid fa-layer-group text-sm"></i>
-                <span x-text="lang === 'ar' ? 'جميع المشاريع' : 'All Projects'"></span>
+                <span x-text="lang === 'ar' ? 'جميع المشاريع' : 'All Projects'">All Projects</span>
             </button>
 
             <button @click="activeProjectCategory = 'erp-management'"
                     :class="activeProjectCategory === 'erp-management' ? 'bg-brand-600 text-white shadow-md shadow-brand-600/20 border-brand-600' : 'bg-white text-slate-600 border border-slate-200 hover:bg-slate-50 hover:text-slate-900 shadow-sm'"
                     class="px-5 py-2.5 rounded-xl font-bold text-xs transition-all duration-300 border flex items-center gap-2 cursor-pointer">
                 <i class="fa-solid fa-building-user text-sm"></i>
-                <span x-text="lang === 'ar' ? 'أنظمة الـ ERP والإدارة' : 'ERP & Management Systems'"></span>
+                <span x-text="lang === 'ar' ? 'أنظمة الـ ERP والإدارة' : 'ERP & Management Systems'">ERP & Management Systems</span>
             </button>
 
             <button @click="activeProjectCategory = 'analytics-iot'"
                     :class="activeProjectCategory === 'analytics-iot' ? 'bg-brand-600 text-white shadow-md shadow-brand-600/20 border-brand-600' : 'bg-white text-slate-600 border border-slate-200 hover:bg-slate-50 hover:text-slate-900 shadow-sm'"
                     class="px-5 py-2.5 rounded-xl font-bold text-xs transition-all duration-300 border flex items-center gap-2 cursor-pointer">
                 <i class="fa-solid fa-chart-line text-sm"></i>
-                <span x-text="lang === 'ar' ? 'تحليل البيانات والمنصات الذكية' : 'Data Analytics & IoT'"></span>
+                <span x-text="lang === 'ar' ? 'تحليل البيانات والمنصات الذكية' : 'Data Analytics & IoT'">Data Analytics & IoT</span>
             </button>
 
             <button @click="activeProjectCategory = 'corporate-websites'"
                     :class="activeProjectCategory === 'corporate-websites' ? 'bg-brand-600 text-white shadow-md shadow-brand-600/20 border-brand-600' : 'bg-white text-slate-600 border border-slate-200 hover:bg-slate-50 hover:text-slate-900 shadow-sm'"
                     class="px-5 py-2.5 rounded-xl font-bold text-xs transition-all duration-300 border flex items-center gap-2 cursor-pointer">
                 <i class="fa-solid fa-globe text-sm"></i>
-                <span x-text="lang === 'ar' ? 'بوابات الشركات والمواقع التعريفية' : 'Corporate Portals'"></span>
+                <span x-text="lang === 'ar' ? 'بوابات الشركات والمواقع التعريفية' : 'Corporate Portals'">Corporate Portals</span>
             </button>
 
             <button @click="activeProjectCategory = 'ecommerce'"
                     :class="activeProjectCategory === 'ecommerce' ? 'bg-brand-600 text-white shadow-md shadow-brand-600/20 border-brand-600' : 'bg-white text-slate-600 border border-slate-200 hover:bg-slate-50 hover:text-slate-900 shadow-sm'"
                     class="px-5 py-2.5 rounded-xl font-bold text-xs transition-all duration-300 border flex items-center gap-2 cursor-pointer">
                 <i class="fa-solid fa-cart-shopping text-sm"></i>
-                <span x-text="lang === 'ar' ? 'المتاجر الإلكترونية' : 'E-Commerce Solutions'"></span>
+                <span x-text="lang === 'ar' ? 'المتاجر الإلكترونية' : 'E-Commerce Solutions'">E-Commerce Solutions</span>
             </button>
         </div>
 
@@ -651,31 +654,31 @@
                     <div>
                         <!-- Visual Image Frame with Hover Zoom -->
                         <div class="h-52 bg-slate-900 overflow-hidden relative">
-                            <img src="img/Custom ERP & Enterprise Management System/WhatsApp Image 2026-08-06 at 5.23.13 PM.jpeg"
+                            <img src="img/projects/el-sokkary-erp/card.webp" width="800" height="500"
                                  alt="El Sokkary Group Enterprise ERP and Financial Management Dashboard Interface"
                                  loading="lazy"
                                  decoding="async"
                                  class="w-full h-full object-cover object-top transition duration-700 group-hover:scale-110 opacity-90 group-hover:opacity-100">
                             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
                             <span class="absolute top-4 left-4 bg-brand-600/90 text-white text-[11px] font-extrabold px-3 py-1 rounded-lg backdrop-blur-md shadow-md"
-                                  x-text="lang === 'ar' ? 'أنظمة الـ ERP والإدارة' : 'ERP & Management Systems'"></span>
+                                  x-text="lang === 'ar' ? 'أنظمة الـ ERP والإدارة' : 'ERP & Management Systems'">ERP & Management Systems</span>
                         </div>
 
                         <div class="p-6 space-y-3">
                             <h3 class="text-xl font-bold text-slate-900 group-hover:text-brand-600 transition"
-                                x-text="lang === 'ar' ? 'مجموعة السكري - نظام ERP سحابي متكامل لإدارة الشركات والحسابات والمساهمين' : 'El Sokkary Group - Custom Enterprise ERP & Financial Management System'"></h3>
+                                x-text="lang === 'ar' ? 'مجموعة السكري - نظام ERP سحابي متكامل لإدارة الشركات والحسابات والمساهمين' : 'El Sokkary Group - Custom Enterprise ERP & Financial Management System'">El Sokkary Group - Custom Enterprise ERP & Financial Management System</h3>
 
                             <p class="text-slate-600 text-xs leading-relaxed line-clamp-2"
-                               x-text="lang === 'ar' ? 'منظومة سحابية متكاملة (ERP) لإدارة التدفقات المالية، حسابات وأرباح المساهمين، دورات التحصيل، وتوليد التقارير الإدارية والمالية بدقة مع بوابة رقمية موحدة.' : 'An all-in-one centralized enterprise ERP platform managing complex financial workflows, shareholder equity, collection tracking, and real-time executive reporting alongside the corporate web presence.'"></p>
+                               x-text="lang === 'ar' ? 'منظومة سحابية متكاملة (ERP) لإدارة التدفقات المالية، حسابات وأرباح المساهمين، دورات التحصيل، وتوليد التقارير الإدارية والمالية بدقة مع بوابة رقمية موحدة.' : 'An all-in-one centralized enterprise ERP platform managing complex financial workflows, shareholder equity, collection tracking, and real-time executive reporting alongside the corporate web presence.'">An all-in-one centralized enterprise ERP platform managing complex financial workflows, shareholder equity, collection tracking, and real-time executive reporting alongside the corporate web presence.</p>
 
                             <!-- Tech Stack Badges -->
                             <div class="flex flex-wrap gap-1.5 pt-2">
                             <span class="bg-slate-100 text-slate-700 font-mono text-[11px] px-2.5 py-1 rounded-md font-semibold"
-                                  x-text="lang === 'ar' ? 'نظام ERP للمؤسسات' : 'Enterprise ERP System'"></span>
+                                  x-text="lang === 'ar' ? 'نظام ERP للمؤسسات' : 'Enterprise ERP System'">Enterprise ERP System</span>
                                 <span class="bg-slate-100 text-slate-700 font-mono text-[11px] px-2.5 py-1 rounded-md font-semibold"
-                                      x-text="lang === 'ar' ? 'لوحات تحكم مالية' : 'Financial Dashboards'"></span>
+                                      x-text="lang === 'ar' ? 'لوحات تحكم مالية' : 'Financial Dashboards'">Financial Dashboards</span>
                                 <span class="bg-slate-100 text-slate-700 font-mono text-[11px] px-2.5 py-1 rounded-md font-semibold"
-                                      x-text="lang === 'ar' ? 'إدارة أرباح المساهمين' : 'Shareholder Equity Management'"></span>
+                                      x-text="lang === 'ar' ? 'إدارة أرباح المساهمين' : 'Shareholder Equity Management'">Shareholder Equity Management</span>
                             </div>
                         </div>
                     </div>
@@ -697,31 +700,31 @@
                     <div>
                         <!-- Visual Image Frame with Hover Zoom -->
                         <div class="h-52 bg-slate-900 overflow-hidden relative">
-                            <img src="img/gym/FireShot Capture 008 - View Trainee - [127.0.0.1].png"
+                            <img src="img/projects/gym-management/card.webp" width="800" height="500"
                                  alt="Fitness & Trainee Progress Management Platform Dashboard Interface"
                                  loading="lazy"
                                  decoding="async"
                                  class="w-full h-full object-cover object-top transition duration-700 group-hover:scale-110 opacity-90 group-hover:opacity-100">
                             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
                             <span class="absolute top-4 left-4 bg-brand-600/90 text-white text-[11px] font-extrabold px-3 py-1 rounded-lg backdrop-blur-md shadow-md"
-                                  x-text="lang === 'ar' ? 'أنظمة الـ ERP والإدارة' : 'ERP & Management Systems'"></span>
+                                  x-text="lang === 'ar' ? 'أنظمة الـ ERP والإدارة' : 'ERP & Management Systems'">ERP & Management Systems</span>
                         </div>
 
                         <div class="p-6 space-y-3">
                             <h3 class="text-xl font-bold text-slate-900 group-hover:text-brand-600 transition"
-                                x-text="lang === 'ar' ? 'منصة إدارة وتتبع أداء المتدربين والأنشطة الرياضية' : 'Fitness & Trainee Progress Management Platform'"></h3>
+                                x-text="lang === 'ar' ? 'منصة إدارة وتتبع أداء المتدربين والأنشطة الرياضية' : 'Fitness & Trainee Progress Management Platform'">Fitness & Trainee Progress Management Platform</h3>
 
                             <p class="text-slate-600 text-xs leading-relaxed line-clamp-2"
-                               x-text="lang === 'ar' ? 'لوحة تحكم تفاعلية تمكن المدربين من إدارة ملفات المشتركين، أتمتة بناء الجداول التدريبية والغذائية، ومتابعة تطور القياسات والنتائج بدقة.' : 'A specialized coaching management system for organizing trainee profiles, automating personalized workout and nutrition plans, and tracking physical transformation metrics.'"></p>
+                               x-text="lang === 'ar' ? 'لوحة تحكم تفاعلية تمكن المدربين من إدارة ملفات المشتركين، أتمتة بناء الجداول التدريبية والغذائية، ومتابعة تطور القياسات والنتائج بدقة.' : 'A specialized coaching management system for organizing trainee profiles, automating personalized workout and nutrition plans, and tracking physical transformation metrics.'">A specialized coaching management system for organizing trainee profiles, automating personalized workout and nutrition plans, and tracking physical transformation metrics.</p>
 
                             <!-- Tech Stack Badges -->
                             <div class="flex flex-wrap gap-1.5 pt-2">
                             <span class="bg-slate-100 text-slate-700 font-mono text-[11px] px-2.5 py-1 rounded-md font-semibold"
-                                  x-text="lang === 'ar' ? 'إدارة العمليات التشغيلية' : 'Operations Management'"></span>
+                                  x-text="lang === 'ar' ? 'إدارة العمليات التشغيلية' : 'Operations Management'">Operations Management</span>
                                 <span class="bg-slate-100 text-slate-700 font-mono text-[11px] px-2.5 py-1 rounded-md font-semibold"
-                                      x-text="lang === 'ar' ? 'تتبع أداء المشتركين' : 'Trainee Tracking'"></span>
+                                      x-text="lang === 'ar' ? 'تتبع أداء المشتركين' : 'Trainee Tracking'">Trainee Tracking</span>
                                 <span class="bg-slate-100 text-slate-700 font-mono text-[11px] px-2.5 py-1 rounded-md font-semibold"
-                                      x-text="lang === 'ar' ? 'منشئ البرامج الرياضية' : 'Custom Program Builder'"></span>
+                                      x-text="lang === 'ar' ? 'منشئ البرامج الرياضية' : 'Custom Program Builder'">Custom Program Builder</span>
                             </div>
                         </div>
                     </div>
@@ -744,31 +747,31 @@
                     <div>
                         <!-- Visual Image Frame with Hover Zoom -->
                         <div class="h-52 bg-slate-900 overflow-hidden relative">
-                            <img src="img/photo-1531482615713-2afd69097998.jpg"
+                            <img src="img/projects/efento-iot/card.webp" width="800" height="500"
                                  alt="Efento Real-Time IoT Sensor Telemetry Analytics and Alert Dashboard"
                                  loading="lazy"
                                  decoding="async"
                                  class="w-full h-full object-cover object-top transition duration-700 group-hover:scale-110 opacity-90 group-hover:opacity-100">
                             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
                             <span class="absolute top-4 left-4 bg-brand-600/90 text-white text-[11px] font-extrabold px-3 py-1 rounded-lg backdrop-blur-md shadow-md"
-                                  x-text="lang === 'ar' ? 'تحليل البيانات والمنصات الذكية' : 'Data Analytics & IoT'"></span>
+                                  x-text="lang === 'ar' ? 'تحليل البيانات والمنصات الذكية' : 'Data Analytics & IoT'">Data Analytics & IoT</span>
                         </div>
 
                         <div class="p-6 space-y-3">
                             <h3 class="text-xl font-bold text-slate-900 group-hover:text-brand-600 transition"
-                                x-text="lang === 'ar' ? 'إيفينتو - منصة تحليل قراءات الحساسات والتنبيهات الحية' : 'Efento - IoT Sensor Analytics & Real-Time Alert Engine'"></h3>
+                                x-text="lang === 'ar' ? 'إيفينتو - منصة تحليل قراءات الحساسات والتنبيهات الحية' : 'Efento - IoT Sensor Analytics & Real-Time Alert Engine'">Efento - IoT Sensor Analytics & Real-Time Alert Engine</h3>
 
                             <p class="text-slate-600 text-xs leading-relaxed line-clamp-2"
-                               x-text="lang === 'ar' ? 'لوحة قيادة ذكية لمعالجة تدفق قراءات الحساسات البيئية والحرارية، توليد رسوم بيانية تفاعلية متقدمة، ونظام تنبيهات فوري عند حدوث انحراف في المعايير.' : 'An intelligent cloud analytics dashboard designed to process high-volume sensor telemetry data, visualize environmental trends with interactive charts, and trigger automated instant alerts.'"></p>
+                               x-text="lang === 'ar' ? 'لوحة قيادة ذكية لمعالجة تدفق قراءات الحساسات البيئية والحرارية، توليد رسوم بيانية تفاعلية متقدمة، ونظام تنبيهات فوري عند حدوث انحراف في المعايير.' : 'An intelligent cloud analytics dashboard designed to process high-volume sensor telemetry data, visualize environmental trends with interactive charts, and trigger automated instant alerts.'">An intelligent cloud analytics dashboard designed to process high-volume sensor telemetry data, visualize environmental trends with interactive charts, and trigger automated instant alerts.</p>
 
                             <!-- Tech Stack Badges -->
                             <div class="flex flex-wrap gap-1.5 pt-2">
                             <span class="bg-slate-100 text-slate-700 font-mono text-[11px] px-2.5 py-1 rounded-md font-semibold"
-                                  x-text="lang === 'ar' ? 'محرك بيانات فورية' : 'Real-Time Data Engine'"></span>
+                                  x-text="lang === 'ar' ? 'محرك بيانات فورية' : 'Real-Time Data Engine'">Real-Time Data Engine</span>
                                 <span class="bg-slate-100 text-slate-700 font-mono text-[11px] px-2.5 py-1 rounded-md font-semibold"
-                                      x-text="lang === 'ar' ? 'رسوم بيانية تفاعلية' : 'Interactive Charts'"></span>
+                                      x-text="lang === 'ar' ? 'رسوم بيانية تفاعلية' : 'Interactive Charts'">Interactive Charts</span>
                                 <span class="bg-slate-100 text-slate-700 font-mono text-[11px] px-2.5 py-1 rounded-md font-semibold"
-                                      x-text="lang === 'ar' ? 'نظام تنبيهات تلقائي' : 'Automated Alert System'"></span>
+                                      x-text="lang === 'ar' ? 'نظام تنبيهات تلقائي' : 'Automated Alert System'">Automated Alert System</span>
                             </div>
                         </div>
                     </div>
@@ -792,31 +795,31 @@
                     <div>
                         <!-- Visual Image Frame with Hover Zoom -->
                         <div class="h-52 bg-slate-900 overflow-hidden relative">
-                            <img src="img/atech/screencapture-atech-automation-2026-08-05-13_55_25.png"
+                            <img src="img/projects/atech-automation/card.webp" width="800" height="500"
                                  alt="Atech Automation Industrial Tech Corporate Portal Interface"
                                  loading="lazy"
                                  decoding="async"
                                  class="w-full h-full object-cover object-top transition duration-700 group-hover:scale-110 opacity-90 group-hover:opacity-100">
                             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
                             <span class="absolute top-4 left-4 bg-brand-600/90 text-white text-[11px] font-extrabold px-3 py-1 rounded-lg backdrop-blur-md shadow-md"
-                                  x-text="lang === 'ar' ? 'بوابات الشركات والمواقع التعريفية' : 'Corporate Portals'"></span>
+                                  x-text="lang === 'ar' ? 'بوابات الشركات والمواقع التعريفية' : 'Corporate Portals'">Corporate Portals</span>
                         </div>
 
                         <div class="p-6 space-y-3">
                             <h3 class="text-xl font-bold text-slate-900 group-hover:text-brand-600 transition"
-                                x-text="lang === 'ar' ? 'أتيك - بوابة الأعمال الرقمية لتقنيات الأتمتة والتحكم الصناعي' : 'Atech - Automation & Industrial Tech Corporate Portal'"></h3>
+                                x-text="lang === 'ar' ? 'أتيك - بوابة الأعمال الرقمية لتقنيات الأتمتة والتحكم الصناعي' : 'Atech - Automation & Industrial Tech Corporate Portal'">Atech - Automation & Industrial Tech Corporate Portal</h3>
 
                             <p class="text-slate-600 text-xs leading-relaxed line-clamp-2"
-                               x-text="lang === 'ar' ? 'موقع تعريفي متطور يبرز حلول وخدمات الأتمتة الصناعية وهندسة التحكم، بتصميم تفاعلي يعكس موثوقية الشركة وهويتها التقنية.' : 'A modern corporate presence engineered to showcase advanced industrial automation solutions, machinery systems, and service capabilities with an interactive tech-forward layout.'"></p>
+                               x-text="lang === 'ar' ? 'موقع تعريفي متطور يبرز حلول وخدمات الأتمتة الصناعية وهندسة التحكم، بتصميم تفاعلي يعكس موثوقية الشركة وهويتها التقنية.' : 'A modern corporate presence engineered to showcase advanced industrial automation solutions, machinery systems, and service capabilities with an interactive tech-forward layout.'">A modern corporate presence engineered to showcase advanced industrial automation solutions, machinery systems, and service capabilities with an interactive tech-forward layout.</p>
 
                             <!-- Tech Stack Badges -->
                             <div class="flex flex-wrap gap-1.5 pt-2">
                             <span class="bg-slate-100 text-slate-700 font-mono text-[11px] px-2.5 py-1 rounded-md font-semibold"
-                                  x-text="lang === 'ar' ? 'بوابة أتمتة صناعية' : 'Industrial Tech Portal'"></span>
+                                  x-text="lang === 'ar' ? 'بوابة أتمتة صناعية' : 'Industrial Tech Portal'">Industrial Tech Portal</span>
                                 <span class="bg-slate-100 text-slate-700 font-mono text-[11px] px-2.5 py-1 rounded-md font-semibold"
-                                      x-text="lang === 'ar' ? 'هوية رقمية مؤسسية' : 'Corporate Identity'"></span>
+                                      x-text="lang === 'ar' ? 'هوية رقمية مؤسسية' : 'Corporate Identity'">Corporate Identity</span>
                                 <span class="bg-slate-100 text-slate-700 font-mono text-[11px] px-2.5 py-1 rounded-md font-semibold"
-                                      x-text="lang === 'ar' ? 'تصميم تفاعلي عصري' : 'Interactive Layout'"></span>
+                                      x-text="lang === 'ar' ? 'تصميم تفاعلي عصري' : 'Interactive Layout'">Interactive Layout</span>
                             </div>
                         </div>
                     </div>
@@ -840,31 +843,31 @@
                     <div>
                         <!-- Visual Image Frame with Hover Zoom -->
                         <div class="h-52 bg-slate-900 overflow-hidden relative">
-                            <img src="img/rowad/screencapture-rowadsurvey-sa-2026-08-05-13_43_39.png"
+                            <img src="img/projects/rowad-survey/card.webp" width="800" height="500"
                                  alt="Ruwad Al-Masaaha Surveying Engineering Equipment Showcase Catalog"
                                  loading="lazy"
                                  decoding="async"
                                  class="w-full h-full object-cover object-top transition duration-700 group-hover:scale-110 opacity-90 group-hover:opacity-100">
                             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
                             <span class="absolute top-4 left-4 bg-brand-600/90 text-white text-[11px] font-extrabold px-3 py-1 rounded-lg backdrop-blur-md shadow-md"
-                                  x-text="lang === 'ar' ? 'بوابات الشركات والمواقع التعريفية' : 'Corporate Portals'"></span>
+                                  x-text="lang === 'ar' ? 'بوابات الشركات والمواقع التعريفية' : 'Corporate Portals'">Corporate Portals</span>
                         </div>
 
                         <div class="p-6 space-y-3">
                             <h3 class="text-xl font-bold text-slate-900 group-hover:text-brand-600 transition"
-                                x-text="lang === 'ar' ? 'رواد المساحة - المنصة الرقمية للخدمات والمعدات المساحية الهندسية' : 'Ruwad Al-Masaaha - Surveying Engineering & Equipment Showcase'"></h3>
+                                x-text="lang === 'ar' ? 'رواد المساحة - المنصة الرقمية للخدمات والمعدات المساحية الهندسية' : 'Ruwad Al-Masaaha - Surveying Engineering & Equipment Showcase'">Ruwad Al-Masaaha - Surveying Engineering & Equipment Showcase</h3>
 
                             <p class="text-slate-600 text-xs leading-relaxed line-clamp-2"
-                               x-text="lang === 'ar' ? 'بوابة تعريفية احترافية تستعرض الخدمات الهندسية المساحية ومعرضاً متكاملاً للأجهزة والمعدات مع المواصفات الفنية وإمكانية طلب العروض.' : 'A specialized engineering showcase platform featuring precision surveying equipment catalogs, technical specifications, and corporate consultation services.'"></p>
+                               x-text="lang === 'ar' ? 'بوابة تعريفية احترافية تستعرض الخدمات الهندسية المساحية ومعرضاً متكاملاً للأجهزة والمعدات مع المواصفات الفنية وإمكانية طلب العروض.' : 'A specialized engineering showcase platform featuring precision surveying equipment catalogs, technical specifications, and corporate consultation services.'">A specialized engineering showcase platform featuring precision surveying equipment catalogs, technical specifications, and corporate consultation services.</p>
 
                             <!-- Tech Stack Badges -->
                             <div class="flex flex-wrap gap-1.5 pt-2">
                             <span class="bg-slate-100 text-slate-700 font-mono text-[11px] px-2.5 py-1 rounded-md font-semibold"
-                                  x-text="lang === 'ar' ? 'كتالوج أجهزة مساحية' : 'Equipment Catalog'"></span>
+                                  x-text="lang === 'ar' ? 'كتالوج أجهزة مساحية' : 'Equipment Catalog'">Equipment Catalog</span>
                                 <span class="bg-slate-100 text-slate-700 font-mono text-[11px] px-2.5 py-1 rounded-md font-semibold"
-                                      x-text="lang === 'ar' ? 'خدمات هندسية متخصصة' : 'Engineering Services'"></span>
+                                      x-text="lang === 'ar' ? 'خدمات هندسية متخصصة' : 'Engineering Services'">Engineering Services</span>
                                 <span class="bg-slate-100 text-slate-700 font-mono text-[11px] px-2.5 py-1 rounded-md font-semibold"
-                                      x-text="lang === 'ar' ? 'تجربة مستخدم رقمية' : 'Modern UX'"></span>
+                                      x-text="lang === 'ar' ? 'تجربة مستخدم رقمية' : 'Modern UX'">Modern UX</span>
                             </div>
                         </div>
                     </div>
@@ -888,31 +891,31 @@
                     <div>
                         <!-- Visual Image Frame with Hover Zoom -->
                         <div class="h-52 bg-slate-900 overflow-hidden relative">
-                            <img src="img/econce/399340159_647924377456221_2463892512346349313_n.jpg"
+                            <img src="img/projects/econce-portal/card.webp" width="800" height="500"
                                  alt="Econce Modern Corporate Identity and Digital Business Portal"
                                  loading="lazy"
                                  decoding="async"
                                  class="w-full h-full object-cover object-top transition duration-700 group-hover:scale-110 opacity-90 group-hover:opacity-100">
                             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
                             <span class="absolute top-4 left-4 bg-brand-600/90 text-white text-[11px] font-extrabold px-3 py-1 rounded-lg backdrop-blur-md shadow-md"
-                                  x-text="lang === 'ar' ? 'بوابات الشركات والمواقع التعريفية' : 'Corporate Portals'"></span>
+                                  x-text="lang === 'ar' ? 'بوابات الشركات والمواقع التعريفية' : 'Corporate Portals'">Corporate Portals</span>
                         </div>
 
                         <div class="p-6 space-y-3">
                             <h3 class="text-xl font-bold text-slate-900 group-hover:text-brand-600 transition"
-                                x-text="lang === 'ar' ? 'إيكونسي - الهوية الرقمية وبوابة الأعمال المؤسسية' : 'Econce - Modern Corporate Business Presence'"></h3>
+                                x-text="lang === 'ar' ? 'إيكونسي - الهوية الرقمية وبوابة الأعمال المؤسسية' : 'Econce - Modern Corporate Business Presence'">Econce - Modern Corporate Business Presence</h3>
 
                             <p class="text-slate-600 text-xs leading-relaxed line-clamp-2"
-                               x-text="lang === 'ar' ? 'بوابة أعمال عصرية تبرز رؤية الشركة وخدماتها الاستراتيجية بتصميم انسيابي وسرعة تصفح عالية على كافة الأجهزة.' : 'A clean, modern corporate web portal focused on brand positioning, clear value proposition delivery, and seamless cross-device user experiences.'"></p>
+                               x-text="lang === 'ar' ? 'بوابة أعمال عصرية تبرز رؤية الشركة وخدماتها الاستراتيجية بتصميم انسيابي وسرعة تصفح عالية على كافة الأجهزة.' : 'A clean, modern corporate web portal focused on brand positioning, clear value proposition delivery, and seamless cross-device user experiences.'">A clean, modern corporate web portal focused on brand positioning, clear value proposition delivery, and seamless cross-device user experiences.</p>
 
                             <!-- Tech Stack Badges -->
                             <div class="flex flex-wrap gap-1.5 pt-2">
                             <span class="bg-slate-100 text-slate-700 font-mono text-[11px] px-2.5 py-1 rounded-md font-semibold"
-                                  x-text="lang === 'ar' ? 'بوابة أعمال مؤسسية' : 'Corporate Web Presence'"></span>
+                                  x-text="lang === 'ar' ? 'بوابة أعمال مؤسسية' : 'Corporate Web Presence'">Corporate Web Presence</span>
                                 <span class="bg-slate-100 text-slate-700 font-mono text-[11px] px-2.5 py-1 rounded-md font-semibold"
-                                      x-text="lang === 'ar' ? 'معمارية نظيفة وسريعة' : 'Clean Architecture'"></span>
+                                      x-text="lang === 'ar' ? 'معمارية نظيفة وسريعة' : 'Clean Architecture'">Clean Architecture</span>
                                 <span class="bg-slate-100 text-slate-700 font-mono text-[11px] px-2.5 py-1 rounded-md font-semibold"
-                                      x-text="lang === 'ar' ? 'تصميم متجاوب بالكامل' : 'Responsive Layout'"></span>
+                                      x-text="lang === 'ar' ? 'تصميم متجاوب بالكامل' : 'Responsive Layout'">Responsive Layout</span>
                             </div>
                         </div>
                     </div>
@@ -934,31 +937,31 @@
                     <div>
                         <!-- Visual Image Frame with Hover Zoom -->
                         <div class="h-52 bg-slate-900 overflow-hidden relative">
-                            <img src="img/vitazone/screencapture-vitazonei-eg-2026-08-05-14_00_26.png"
+                            <img src="img/projects/vitazone-store/card.webp" width="800" height="500"
                                  alt="Vitazone High-Performance Supplement E-Commerce Digital Storefront"
                                  loading="lazy"
                                  decoding="async"
                                  class="w-full h-full object-cover object-top transition duration-700 group-hover:scale-110 opacity-90 group-hover:opacity-100">
                             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
                             <span class="absolute top-4 left-4 bg-brand-600/90 text-white text-[11px] font-extrabold px-3 py-1 rounded-lg backdrop-blur-md shadow-md"
-                                  x-text="lang === 'ar' ? 'المتاجر الإلكترونية' : 'E-Commerce Solutions'"></span>
+                                  x-text="lang === 'ar' ? 'المتاجر الإلكترونية' : 'E-Commerce Solutions'">E-Commerce Solutions</span>
                         </div>
 
                         <div class="p-6 space-y-3">
                             <h3 class="text-xl font-bold text-slate-900 group-hover:text-brand-600 transition"
-                                x-text="lang === 'ar' ? 'فيتازون - منصة بيع إلكتروني متكاملة للمنتجات الصحية' : 'Vitazone - High-Performance E-Commerce Platform'"></h3>
+                                x-text="lang === 'ar' ? 'فيتازون - منصة بيع إلكتروني متكاملة للمنتجات الصحية' : 'Vitazone - High-Performance E-Commerce Platform'">Vitazone - High-Performance E-Commerce Platform</h3>
 
                             <p class="text-slate-600 text-xs leading-relaxed line-clamp-2"
-                               x-text="lang === 'ar' ? 'متجر إلكتروني فائق السرعة لعرض وبيع المنتجات بتجربة تسوق سلسة، سلة شراء ذكية، وإدارة ديناميكية للمخزون والتصنيفات.' : 'A fast, user-friendly digital storefront offering streamlined product browsing, frictionless checkout flows, and automated inventory and category management.'"></p>
+                               x-text="lang === 'ar' ? 'متجر إلكتروني فائق السرعة لعرض وبيع المنتجات بتجربة تسوق سلسة، سلة شراء ذكية، وإدارة ديناميكية للمخزون والتصنيفات.' : 'A fast, user-friendly digital storefront offering streamlined product browsing, frictionless checkout flows, and automated inventory and category management.'">A fast, user-friendly digital storefront offering streamlined product browsing, frictionless checkout flows, and automated inventory and category management.</p>
 
                             <!-- Tech Stack Badges -->
                             <div class="flex flex-wrap gap-1.5 pt-2">
                             <span class="bg-slate-100 text-slate-700 font-mono text-[11px] px-2.5 py-1 rounded-md font-semibold"
-                                  x-text="lang === 'ar' ? 'تجارة إلكترونية متكاملة' : 'Digital Commerce'"></span>
+                                  x-text="lang === 'ar' ? 'تجارة إلكترونية متكاملة' : 'Digital Commerce'">Digital Commerce</span>
                                 <span class="bg-slate-100 text-slate-700 font-mono text-[11px] px-2.5 py-1 rounded-md font-semibold"
-                                      x-text="lang === 'ar' ? 'إدارة المخزون والمنتجات' : 'Inventory Management'"></span>
+                                      x-text="lang === 'ar' ? 'إدارة المخزون والمنتجات' : 'Inventory Management'">Inventory Management</span>
                                 <span class="bg-slate-100 text-slate-700 font-mono text-[11px] px-2.5 py-1 rounded-md font-semibold"
-                                      x-text="lang === 'ar' ? 'تجربة شراء سلسة' : 'Streamlined Checkout'"></span>
+                                      x-text="lang === 'ar' ? 'تجربة شراء سلسة' : 'Streamlined Checkout'">Streamlined Checkout</span>
                             </div>
                         </div>
                     </div>
@@ -976,11 +979,11 @@
     <div class="max-w-7xl mx-auto px-6">
         <div class="text-center max-w-2xl mx-auto mb-16" data-aos="fade-up">
             <span class="text-brand-600 font-bold text-xs uppercase tracking-wider bg-brand-100/50 px-3 py-1 rounded-md"
-                  x-text="lang === 'ar' ? 'الاستثمار التقني' : 'Technical Investment'"></span>
+                  x-text="lang === 'ar' ? 'الاستثمار التقني' : 'Technical Investment'">Technical Investment</span>
             <h2 class="text-3xl font-bold text-slate-900 mt-2 mb-3"
-                x-text="lang === 'ar' ? 'باقات البرمجة والتطوير' : 'Development Pricing Plans'"></h2>
+                x-text="lang === 'ar' ? 'باقات البرمجة والتطوير' : 'Development Pricing Plans'">Development Pricing Plans</h2>
             <p class="text-slate-600 text-sm"
-               x-text="lang === 'ar' ? 'اختر الباقة المناسبة لمرحلة انطلاق واستثمار مشروعك مع DevHubIT.' : 'Choose the best development package for your business phase with DevHubIT.'"></p>
+               x-text="lang === 'ar' ? 'اختر الباقة المناسبة لمرحلة انطلاق واستثمار مشروعك مع DevHubIT.' : 'Choose the best development package for your business phase with DevHubIT.'">Choose the best development package for your business phase with DevHubIT.</p>
         </div>
 
         <div class="grid md:grid-cols-3 gap-8 items-center">
@@ -989,59 +992,59 @@
                  data-aos="fade-up" data-aos-delay="100">
                 <div>
                     <h3 class="text-xl font-bold text-slate-900 mb-2"
-                        x-text="lang === 'ar' ? 'باقة الانطلاق (MVP)' : 'Startup (MVP) Plan'"></h3>
+                        x-text="lang === 'ar' ? 'باقة الانطلاق (MVP)' : 'Startup (MVP) Plan'">Startup (MVP) Plan</h3>
                     <p class="text-slate-500 text-xs mb-6"
-                       x-text="lang === 'ar' ? 'مناسبة للمشاريع الناشئة واختبار الفكرة في السوق بسرعة.' : 'Ideal for early-stage startups testing ideas fast in the market.'"></p>
+                       x-text="lang === 'ar' ? 'مناسبة للمشاريع الناشئة واختبار الفكرة في السوق بسرعة.' : 'Ideal for early-stage startups testing ideas fast in the market.'">Ideal for early-stage startups testing ideas fast in the market.</p>
                     <div class="mb-6">
                         <span class="text-3xl font-extrabold text-slate-900"
-                              x-text="lang === 'ar' ? 'مخصصة' : 'Custom'"></span>
+                              x-text="lang === 'ar' ? 'مخصصة' : 'Custom'">Custom</span>
                     </div>
                     <ul class="space-y-3 text-sm text-slate-600 mb-8">
                         <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> <span
-                                x-text="lang === 'ar' ? 'صفحة هبوط أو موقع تعريف متكامل' : 'Custom Landing Page'"></span>
+                                x-text="lang === 'ar' ? 'صفحة هبوط أو موقع تعريف متكامل' : 'Custom Landing Page'">Custom Landing Page</span>
                         </li>
                         <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> <span
-                                x-text="lang === 'ar' ? 'لوحة تحكم بسيطة لإدارة المحتوى' : 'Basic Content Admin Panel'"></span>
+                                x-text="lang === 'ar' ? 'لوحة تحكم بسيطة لإدارة المحتوى' : 'Basic Content Admin Panel'">Basic Content Admin Panel</span>
                         </li>
                         <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> <span
-                                x-text="lang === 'ar' ? 'تصميم متجاوب 100% مع الموبايل' : '100% Responsive Design'"></span>
+                                x-text="lang === 'ar' ? 'تصميم متجاوب 100% مع الموبايل' : '100% Responsive Design'">100% Responsive Design</span>
                         </li>
                     </ul>
                 </div>
                 <a href="#contact"
                    class="w-full text-center bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold py-3 rounded-xl transition"
-                   x-text="lang === 'ar' ? 'طلب الباقة' : 'Request Plan'"></a>
+                   x-text="lang === 'ar' ? 'طلب الباقة' : 'Request Plan'">Request Plan</a>
             </div>
 
             <!-- Featured Plan -->
             <div class="bg-white p-8 rounded-3xl border-2 border-brand-600 shadow-2xl relative flex flex-col justify-between transform md:-translate-y-2"
                  data-aos="fade-up" data-aos-delay="200">
                 <span class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-brand-600 text-white text-xs px-4 py-1 rounded-full font-bold shadow-md"
-                      x-text="lang === 'ar' ? 'الأكثر طلباً 🔥' : 'Most Popular 🔥'"></span>
+                      x-text="lang === 'ar' ? 'الأكثر طلباً 🔥' : 'Most Popular 🔥'">Most Popular 🔥</span>
                 <div>
                     <h3 class="text-xl font-bold text-slate-900 mb-2"
-                        x-text="lang === 'ar' ? 'باقة الأعمال (Professional)' : 'Professional Plan'"></h3>
+                        x-text="lang === 'ar' ? 'باقة الأعمال (Professional)' : 'Professional Plan'">Professional Plan</h3>
                     <p class="text-slate-500 text-xs mb-6"
-                       x-text="lang === 'ar' ? 'نظام متكامل لتطوير الأعمال والمنصات التفاعلية.' : 'Complete web application system tailored for growing operations.'"></p>
+                       x-text="lang === 'ar' ? 'نظام متكامل لتطوير الأعمال والمنصات التفاعلية.' : 'Complete web application system tailored for growing operations.'">Complete web application system tailored for growing operations.</p>
                     <div class="mb-6">
                         <span class="text-3xl font-extrabold text-slate-900"
-                              x-text="lang === 'ar' ? 'مخصصة' : 'Custom'"></span>
+                              x-text="lang === 'ar' ? 'مخصصة' : 'Custom'">Custom</span>
                     </div>
                     <ul class="space-y-3.5 text-sm text-slate-600 mb-8">
                         <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> <span
-                                x-text="lang === 'ar' ? 'تطبيق ويب سحابي متكامل (Web App)' : 'Full Web Application System'"></span>
+                                x-text="lang === 'ar' ? 'تطبيق ويب سحابي متكامل (Web App)' : 'Full Web Application System'">Full Web Application System</span>
                         </li>
                         <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> <span
-                                x-text="lang === 'ar' ? 'لوحة تحكم متقدمة بالكامل' : 'Advanced Admin Dashboard'"></span>
+                                x-text="lang === 'ar' ? 'لوحة تحكم متقدمة بالكامل' : 'Advanced Admin Dashboard'">Advanced Admin Dashboard</span>
                         </li>
                         <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> <span
-                                x-text="lang === 'ar' ? 'قواعد بيانات مهيكلة ومصممة للتوسع' : 'Scalable Database Architecture'"></span>
+                                x-text="lang === 'ar' ? 'قواعد بيانات مهيكلة ومصممة للتوسع' : 'Scalable Database Architecture'">Scalable Database Architecture</span>
                         </li>
                     </ul>
                 </div>
                 <a href="#contact"
                    class="w-full text-center bg-brand-600 hover:bg-brand-700 text-white font-bold py-3.5 rounded-xl transition shadow-lg shadow-brand-500/30"
-                   x-text="lang === 'ar' ? 'طلب الباقة' : 'Request Plan'"></a>
+                   x-text="lang === 'ar' ? 'طلب الباقة' : 'Request Plan'">Request Plan</a>
             </div>
 
             <!-- Custom Plan -->
@@ -1049,28 +1052,28 @@
                  data-aos="fade-up" data-aos-delay="300">
                 <div>
                     <h3 class="text-xl font-bold text-slate-900 mb-2"
-                        x-text="lang === 'ar' ? 'باقة المؤسسات (Enterprise)' : 'Enterprise Plan'"></h3>
+                        x-text="lang === 'ar' ? 'باقة المؤسسات (Enterprise)' : 'Enterprise Plan'">Enterprise Plan</h3>
                     <p class="text-slate-500 text-xs mb-6"
-                       x-text="lang === 'ar' ? 'حلول برمجية معقدة وأنظمة مخصصة للشركات.' : 'Complex custom software engineered for larger organizations.'"></p>
+                       x-text="lang === 'ar' ? 'حلول برمجية معقدة وأنظمة مخصصة للشركات.' : 'Complex custom software engineered for larger organizations.'">Complex custom software engineered for larger organizations.</p>
                     <div class="mb-6">
                         <span class="text-3xl font-extrabold text-slate-900"
-                              x-text="lang === 'ar' ? 'حسب الطلب' : 'On Demand'"></span>
+                              x-text="lang === 'ar' ? 'حسب الطلب' : 'On Demand'">On Demand</span>
                     </div>
                     <ul class="space-y-3 text-sm text-slate-600 mb-8">
                         <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> <span
-                                x-text="lang === 'ar' ? 'إعداد بنية تحتية سحابية مخصصة' : 'Custom Cloud Infrastructure'"></span>
+                                x-text="lang === 'ar' ? 'إعداد بنية تحتية سحابية مخصصة' : 'Custom Cloud Infrastructure'">Custom Cloud Infrastructure</span>
                         </li>
                         <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> <span
-                                x-text="lang === 'ar' ? 'معالجة وهيكلة قواعد البيانات الضخمة' : 'Large Scale DB Optimization'"></span>
+                                x-text="lang === 'ar' ? 'معالجة وهيكلة قواعد البيانات الضخمة' : 'Large Scale DB Optimization'">Large Scale DB Optimization</span>
                         </li>
                         <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> <span
-                                x-text="lang === 'ar' ? 'الربط مع أنظمة خارجية (APIs)' : 'APIs & Third-party Integrations'"></span>
+                                x-text="lang === 'ar' ? 'الربط مع أنظمة خارجية (APIs)' : 'APIs & Third-party Integrations'">APIs & Third-party Integrations</span>
                         </li>
                     </ul>
                 </div>
                 <a href="#contact"
                    class="w-full text-center bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold py-3 rounded-xl transition"
-                   x-text="lang === 'ar' ? 'تواصل للاستشارة' : 'Contact Us'"></a>
+                   x-text="lang === 'ar' ? 'تواصل للاستشارة' : 'Contact Us'">Contact Us</a>
             </div>
         </div>
     </div>
@@ -1082,9 +1085,9 @@
         <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-16 gap-4" data-aos="fade-up">
             <div>
                 <span class="text-brand-600 font-bold text-xs uppercase tracking-wider bg-brand-50 px-3 py-1 rounded-md"
-                      x-text="lang === 'ar' ? 'مدونة DevHubIT' : 'DevHubIT Blog'"></span>
+                      x-text="lang === 'ar' ? 'مدونة DevHubIT' : 'DevHubIT Blog'">DevHubIT Blog</span>
                 <h2 class="text-3xl font-bold text-slate-900 mt-2"
-                    x-text="lang === 'ar' ? 'مقالات ونصائح تقنية' : 'Software Insights & Articles'"></h2>
+                    x-text="lang === 'ar' ? 'مقالات ونصائح تقنية' : 'Software Insights & Articles'">Software Insights & Articles</h2>
             </div>
         </div>
 
@@ -1097,26 +1100,26 @@
                     <div class="h-48 bg-gradient-to-br from-slate-900 via-brand-950 to-slate-900 flex items-center justify-center text-brand-400 relative overflow-hidden">
                         <i class="fa-solid fa-database text-6xl group-hover:scale-110 transition duration-500 text-brand-500/80"></i>
                         <span class="absolute top-4 left-4 bg-brand-600/90 text-white text-[11px] font-extrabold px-3 py-1 rounded-lg backdrop-blur-md shadow-md"
-                              x-text="lang === 'ar' ? 'معمارية قواعد البيانات' : 'Backend & DB'"></span>
+                              x-text="lang === 'ar' ? 'معمارية قواعد البيانات' : 'Backend & DB'">Backend & DB</span>
                         <span class="absolute bottom-4 right-4 bg-slate-950/80 text-slate-300 text-[10px] font-mono font-bold px-2.5 py-1 rounded-md border border-slate-800 flex items-center gap-1.5">
                             <i class="fa-regular fa-clock text-brand-400"></i>
-                            <span x-text="lang === 'ar' ? '5 دقائق قراءة' : '5 min read'"></span>
+                            <span x-text="lang === 'ar' ? '5 دقائق قراءة' : '5 min read'">5 min read</span>
                         </span>
                     </div>
 
                     <div class="p-6 space-y-3">
                         <span class="text-[11px] font-bold text-slate-400 block"
-                              x-text="lang === 'ar' ? 'فريق الهندسة (DevHubIT) • 12 أغسطس 2026' : 'DevHubIT Engineering Team • Aug 12, 2026'"></span>
+                              x-text="lang === 'ar' ? 'فريق الهندسة (DevHubIT) • 12 أغسطس 2026' : 'DevHubIT Engineering Team • Aug 12, 2026'">DevHubIT Engineering Team • Aug 12, 2026</span>
                         <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-brand-600 transition leading-snug"
-                            x-text="lang === 'ar' ? 'لماذا تعتبر سرعة الأداء وهيكلة قواعد البيانات هي الأساس لنجاح مشروعك البرمجي؟' : 'Why Database Architecture & Performance Optimization Matter for Web Applications'"></h3>
+                            x-text="lang === 'ar' ? 'لماذا تعتبر سرعة الأداء وهيكلة قواعد البيانات هي الأساس لنجاح مشروعك البرمجي؟' : 'Why Database Architecture & Performance Optimization Matter for Web Applications'">Why Database Architecture & Performance Optimization Matter for Web Applications</h3>
 
                         <p class="text-slate-600 text-xs leading-relaxed line-clamp-3"
-                           x-text="lang === 'ar' ? 'استعراض فني لكيفية تأثير قواعد البيانات فائقة الأداء والهيكلة الذكية على حماية التطبيق من السقوط وتخفيض تكاليف الخوادم.' : 'In-depth engineering breakdown on how high-performance data architecture, memory optimization, and clean backend structures prevent server crashes.'"></p>
+                           x-text="lang === 'ar' ? 'استعراض فني لكيفية تأثير قواعد البيانات فائقة الأداء والهيكلة الذكية على حماية التطبيق من السقوط وتخفيض تكاليف الخوادم.' : 'In-depth engineering breakdown on how high-performance data architecture, memory optimization, and clean backend structures prevent server crashes.'">In-depth engineering breakdown on how high-performance data architecture, memory optimization, and clean backend structures prevent server crashes.</p>
                     </div>
                 </div>
 
                 <div class="px-6 pb-6 pt-2 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-brand-600 group-hover:text-brand-700">
-                    <span x-text="lang === 'ar' ? 'اقرأ المقال الكامل' : 'Read Article'"></span>
+                    <span x-text="lang === 'ar' ? 'اقرأ المقال الكامل' : 'Read Article'">Read Article</span>
                     <div class="w-8 h-8 rounded-full bg-brand-50 text-brand-600 flex items-center justify-center group-hover:bg-brand-600 group-hover:text-white transition-all duration-300">
                         <i class="fa-solid" :class="lang === 'ar' ? 'fa-arrow-left' : 'fa-arrow-right'"></i>
                     </div>
@@ -1131,26 +1134,26 @@
                     <div class="h-48 bg-gradient-to-br from-slate-900 via-emerald-950 to-slate-900 flex items-center justify-center text-emerald-400 relative overflow-hidden">
                         <i class="fa-solid fa-gauge-high text-6xl group-hover:scale-110 transition duration-500 text-emerald-500/80"></i>
                         <span class="absolute top-4 left-4 bg-emerald-600/90 text-white text-[11px] font-extrabold px-3 py-1 rounded-lg backdrop-blur-md shadow-md"
-                              x-text="lang === 'ar' ? 'أنظمة الإدارة والأتمتة' : 'Dashboards & Automation'"></span>
+                              x-text="lang === 'ar' ? 'أنظمة الإدارة والأتمتة' : 'Dashboards & Automation'">Dashboards & Automation</span>
                         <span class="absolute bottom-4 right-4 bg-slate-950/80 text-slate-300 text-[10px] font-mono font-bold px-2.5 py-1 rounded-md border border-slate-800 flex items-center gap-1.5">
                             <i class="fa-regular fa-clock text-emerald-400"></i>
-                            <span x-text="lang === 'ar' ? '6 دقائق قراءة' : '6 min read'"></span>
+                            <span x-text="lang === 'ar' ? '6 دقائق قراءة' : '6 min read'">6 min read</span>
                         </span>
                     </div>
 
                     <div class="p-6 space-y-3">
                         <span class="text-[11px] font-bold text-slate-400 block"
-                              x-text="lang === 'ar' ? 'فريق الهندسة (DevHubIT) • 10 أغسطس 2026' : 'DevHubIT Engineering Team • Aug 10, 2026'"></span>
+                              x-text="lang === 'ar' ? 'فريق الهندسة (DevHubIT) • 10 أغسطس 2026' : 'DevHubIT Engineering Team • Aug 10, 2026'">DevHubIT Engineering Team • Aug 10, 2026</span>
                         <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-brand-600 transition leading-snug"
-                            x-text="lang === 'ar' ? 'كيف تساعدك لوحة التحكم المخصصة (Custom Dashboard) على أتمتة وتسهيل إدارة أعمالك؟' : 'How Custom Admin Dashboards Streamline and Automate Business Operations'"></h3>
+                            x-text="lang === 'ar' ? 'كيف تساعدك لوحة التحكم المخصصة (Custom Dashboard) على أتمتة وتسهيل إدارة أعمالك؟' : 'How Custom Admin Dashboards Streamline and Automate Business Operations'">How Custom Admin Dashboards Streamline and Automate Business Operations</h3>
 
                         <p class="text-slate-600 text-xs leading-relaxed line-clamp-3"
-                           x-text="lang === 'ar' ? 'مقارنة بين القوالب الجاهزة البطيئة واللوحات المخصصة بالكامل، مع تسليط الضوء على سرعة اتخاذ القرار وأتمتة التقارير.' : 'Discover the key benefits of building tailored real-time dashboards over slow generic templates for operational automation.'"></p>
+                           x-text="lang === 'ar' ? 'مقارنة بين القوالب الجاهزة البطيئة واللوحات المخصصة بالكامل، مع تسليط الضوء على سرعة اتخاذ القرار وأتمتة التقارير.' : 'Discover the key benefits of building tailored real-time dashboards over slow generic templates for operational automation.'">Discover the key benefits of building tailored real-time dashboards over slow generic templates for operational automation.</p>
                     </div>
                 </div>
 
                 <div class="px-6 pb-6 pt-2 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-brand-600 group-hover:text-brand-700">
-                    <span x-text="lang === 'ar' ? 'اقرأ المقال الكامل' : 'Read Article'"></span>
+                    <span x-text="lang === 'ar' ? 'اقرأ المقال الكامل' : 'Read Article'">Read Article</span>
                     <div class="w-8 h-8 rounded-full bg-brand-50 text-brand-600 flex items-center justify-center group-hover:bg-brand-600 group-hover:text-white transition-all duration-300">
                         <i class="fa-solid" :class="lang === 'ar' ? 'fa-arrow-left' : 'fa-arrow-right'"></i>
                     </div>
@@ -1165,26 +1168,26 @@
                     <div class="h-48 bg-gradient-to-br from-slate-900 via-amber-950 to-slate-900 flex items-center justify-center text-amber-400 relative overflow-hidden">
                         <i class="fa-solid fa-rocket text-6xl group-hover:scale-110 transition duration-500 text-amber-500/80"></i>
                         <span class="absolute top-4 left-4 bg-amber-600/90 text-white text-[11px] font-extrabold px-3 py-1 rounded-lg backdrop-blur-md shadow-md"
-                              x-text="lang === 'ar' ? 'استراتيجية وتوسع المشاريع' : 'Startup Tech Strategy'"></span>
+                              x-text="lang === 'ar' ? 'استراتيجية وتوسع المشاريع' : 'Startup Tech Strategy'">Startup Tech Strategy</span>
                         <span class="absolute bottom-4 right-4 bg-slate-950/80 text-slate-300 text-[10px] font-mono font-bold px-2.5 py-1 rounded-md border border-slate-800 flex items-center gap-1.5">
                             <i class="fa-regular fa-clock text-amber-400"></i>
-                            <span x-text="lang === 'ar' ? '4 دقائق قراءة' : '4 min read'"></span>
+                            <span x-text="lang === 'ar' ? '4 دقائق قراءة' : '4 min read'">4 min read</span>
                         </span>
                     </div>
 
                     <div class="p-6 space-y-3">
                         <span class="text-[11px] font-bold text-slate-400 block"
-                              x-text="lang === 'ar' ? 'فريق الهندسة (DevHubIT) • 05 أغسطس 2026' : 'DevHubIT Engineering Team • Aug 05, 2026'"></span>
+                              x-text="lang === 'ar' ? 'فريق الهندسة (DevHubIT) • 05 أغسطس 2026' : 'DevHubIT Engineering Team • Aug 05, 2026'">DevHubIT Engineering Team • Aug 05, 2026</span>
                         <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-brand-600 transition leading-snug"
-                            x-text="lang === 'ar' ? 'من الـ MVP إلى النظام المتكامل: كيف تبدأ مشروعك البرمجي بتكلفة ذكية وتتوسع بسرعة؟' : 'MVP vs. Scalable Enterprise Systems: How to Launch Fast and Scale Smart'"></h3>
+                            x-text="lang === 'ar' ? 'من الـ MVP إلى النظام المتكامل: كيف تبدأ مشروعك البرمجي بتكلفة ذكية وتتوسع بسرعة؟' : 'MVP vs. Scalable Enterprise Systems: How to Launch Fast and Scale Smart'">MVP vs. Scalable Enterprise Systems: How to Launch Fast and Scale Smart</h3>
 
                         <p class="text-slate-600 text-xs leading-relaxed line-clamp-3"
-                           x-text="lang === 'ar' ? 'دليل شامل لأصحاب الشركات والمشاريع لاختبار الفكرة في السوق بأقل الديون التقنية وتجنب الهدر المالي.' : 'Practical guide for business leaders on launching a Minimal Viable Product (MVP) rapidly without sacrificing future scalability.'"></p>
+                           x-text="lang === 'ar' ? 'دليل شامل لأصحاب الشركات والمشاريع لاختبار الفكرة في السوق بأقل الديون التقنية وتجنب الهدر المالي.' : 'Practical guide for business leaders on launching a Minimal Viable Product (MVP) rapidly without sacrificing future scalability.'">Practical guide for business leaders on launching a Minimal Viable Product (MVP) rapidly without sacrificing future scalability.</p>
                     </div>
                 </div>
 
                 <div class="px-6 pb-6 pt-2 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-brand-600 group-hover:text-brand-700">
-                    <span x-text="lang === 'ar' ? 'اقرأ المقال الكامل' : 'Read Article'"></span>
+                    <span x-text="lang === 'ar' ? 'اقرأ المقال الكامل' : 'Read Article'">Read Article</span>
                     <div class="w-8 h-8 rounded-full bg-brand-50 text-brand-600 flex items-center justify-center group-hover:bg-brand-600 group-hover:text-white transition-all duration-300">
                         <i class="fa-solid" :class="lang === 'ar' ? 'fa-arrow-left' : 'fa-arrow-right'"></i>
                     </div>
@@ -1199,20 +1202,20 @@
 <section id="contact" class="relative rounded-3xl overflow-hidden bg-gradient-to-r from-brand-600 via-brand-700 to-brand-800 p-8 sm:p-12 text-center space-y-6 shadow-2xl shadow-brand-600/25" data-aos="fade-up">
     <div class="max-w-2xl mx-auto space-y-4 relative z-10">
             <span class="inline-block bg-white/20 text-white border border-white/30 px-4 py-1.5 rounded-full text-xs font-extrabold"
-                  x-text="lang === 'ar' ? '⚡ هل تحتاج لنظام سحابي بنفس الجودة والإتقان؟' : '⚡ Need a High-Performance Software System?'"></span>
+                  x-text="lang === 'ar' ? '⚡ هل تحتاج لنظام سحابي بنفس الجودة والإتقان؟' : '⚡ Need a High-Performance Software System?'">⚡ Need a High-Performance Software System?</span>
 
         <h2 class="text-2xl sm:text-4xl font-black text-white leading-snug"
-            x-text="lang === 'ar' ? 'فريق DevHubIT جاهز لبناء حلولك البرمجية المخصصة' : 'DevHubIT Engineering Team is Ready to Build Your Solution'"></h2>
+            x-text="lang === 'ar' ? 'فريق DevHubIT جاهز لبناء حلولك البرمجية المخصصة' : 'DevHubIT Engineering Team is Ready to Build Your Solution'">DevHubIT Engineering Team is Ready to Build Your Solution</h2>
 
         <p class="text-brand-100 text-xs sm:text-sm leading-relaxed"
-           x-text="lang === 'ar' ? 'تواصل معنا مباشرة لنناقش تفاصيل متطلباتك، ونحدد أفضل معمارية قواعد بيانات وتقنيات تناسب حجم أعمالك.' : 'Contact us directly to discuss your requirements, system architecture, and launch timeline.'"></p>
+           x-text="lang === 'ar' ? 'تواصل معنا مباشرة لنناقش تفاصيل متطلباتك، ونحدد أفضل معمارية قواعد بيانات وتقنيات تناسب حجم أعمالك.' : 'Contact us directly to discuss your requirements, system architecture, and launch timeline.'">Contact us directly to discuss your requirements, system architecture, and launch timeline.</p>
 
         <div class="pt-4 flex flex-wrap justify-center gap-4">
             <a href="https://wa.me/201555646040?text=السلام%20عليكم،%20حابب%20أستفسر%20عن%20تطوير%20نظام%20برمجي%20مخصص"
                target="_blank"
                class="bg-emerald-500 hover:bg-emerald-400 text-white font-extrabold px-8 py-4 rounded-2xl shadow-xl shadow-emerald-900/30 flex items-center gap-3 transition transform hover:scale-105">
                 <i class="fa-brands fa-whatsapp text-2xl"></i>
-                <span x-text="lang === 'ar' ? 'طلب استشارة فنية عبر الواتساب' : 'Request Technical Consultation'"></span>
+                <span x-text="lang === 'ar' ? 'طلب استشارة فنية عبر الواتساب' : 'Request Technical Consultation'">Request Technical Consultation</span>
             </a>
         </div>
     </div>
@@ -1235,4 +1238,4 @@
     });
 </script>
 </body>
-</html>
+</html>
