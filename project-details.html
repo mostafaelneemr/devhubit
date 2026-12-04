@@ -511,6 +511,7 @@
             lightboxImg: '',
             
             slugList: [
+                'nabta-nursery',
                 'el-sokkary-erp',
                 'gym-management',
                 'efento-iot',
@@ -521,6 +522,80 @@
             ],
 
             projects: {
+                'nabta-nursery': {
+                    slug: 'nabta-nursery',
+                    title: {
+                        ar: 'نبتة - نظام إدارة الحضانات المتكامل',
+                        en: 'Nabta - All-in-One Nursery Management System'
+                    },
+                    tagline: {
+                        ar: 'نظام سحابي يدير الحضانة كلها من شاشة واحدة: الأطفال وأولياء الأمور، التحضير اليومي والاستلام والتسليم، الاشتراكات والفواتير، والتواصل مع الأهل.',
+                        en: 'A cloud platform that runs the whole nursery from one screen: children and guardians, daily attendance and pickup, subscriptions and invoices, and parent communication.'
+                    },
+                    category: {
+                        ar: 'أنظمة التعليم والحضانات',
+                        en: 'Education & Nursery Systems'
+                    },
+                    industry: {
+                        ar: 'الحضانات ورياض الأطفال',
+                        en: 'Nurseries & Early Childhood Education'
+                    },
+                    type: {
+                        ar: 'منصة إدارة سحابية (SaaS) - ديمو متاح للتجربة',
+                        en: 'Cloud Management Platform (SaaS) - Live Demo Available'
+                    },
+                    urlDisplay: 'education.devhubit.com/system',
+                    liveUrl: 'https://education.devhubit.com/',
+                    heroImage: 'img/projects/nabta-nursery/dashboard.webp',
+                    techStack: ['Attendance & Pickup', 'Subscriptions & Invoicing', 'Parent Messaging', 'Reports Center'],
+                    gallery: [
+                        {
+                            img: 'img/projects/nabta-nursery/dashboard.webp',
+                            title: { ar: 'لوحة القيادة والمؤشرات', en: 'Leadership Dashboard' },
+                            desc: { ar: 'الأطفال المقيدون، الحضور والغياب اليومي، والاستلام والتسليم في نظرة واحدة.', en: 'Enrolled children, today\'s attendance and pickups at a glance.' }
+                        },
+                        {
+                            img: 'img/projects/nabta-nursery/attendance.webp',
+                            title: { ar: 'التحضير اليومي', en: 'Daily Attendance' },
+                            desc: { ar: 'تسجيل الحضور والتأخير والغياب لكل طفل بضغطة، مع سجل الاستلام والتسليم.', en: 'Mark present, late or absent per child in one tap, with a pickup log.' }
+                        },
+                        {
+                            img: 'img/projects/nabta-nursery/invoice.webp',
+                            title: { ar: 'الفواتير وسندات القبض', en: 'Invoices & Payments' },
+                            desc: { ar: 'فاتورة لكل اشتراك، تسجيل السداد، ومتابعة المتبقي على كل ولي أمر.', en: 'An invoice per subscription, payment recording and balance tracking per guardian.' }
+                        },
+                        {
+                            img: 'img/projects/nabta-nursery/finance.webp',
+                            title: { ar: 'التقارير المالية', en: 'Financial Reports' },
+                            desc: { ar: 'إجمالي المفوتر والمحصل والمستحقات المتأخرة وطرق السداد.', en: 'Total billed, collected, outstanding balances and payment methods.' }
+                        },
+                        {
+                            img: 'img/projects/nabta-nursery/parents-messages.webp',
+                            title: { ar: 'التواصل مع أولياء الأمور', en: 'Parent Messaging' },
+                            desc: { ar: 'رسائل فردية أو جماعية لأولياء الأمور مع قوالب جاهزة.', en: 'Individual or group messages to guardians, with ready-made templates.' }
+                        },
+                        {
+                            img: 'img/projects/nabta-nursery/reports.webp',
+                            title: { ar: 'مركز التقارير الموحد', en: 'Unified Reports Center' },
+                            desc: { ar: 'تقارير الطلاب والحضور والاشتراكات والتحصيل والملخص الإداري.', en: 'Students, attendance, subscriptions, collections and an executive summary.' }
+                        }
+                    ],
+                    challenge: {
+                        ar: 'الحضانات بتدير الحضور في كشكول، والاشتراكات في شيت إكسل، والتواصل مع الأهل على جروبات واتساب. النتيجة: اشتراكات بتخلص من غير متابعة، ومستحقات متأخرة محدش واخد باله منها، ومفيش صورة واضحة للإدارة.',
+                        en: 'Nurseries track attendance on paper, subscriptions in spreadsheets and parent communication in WhatsApp groups, so renewals slip, late balances go unnoticed and management has no clear picture.'
+                    },
+                    solution: {
+                        ar: 'نبتة بيجمع كل ده في نظام واحد: ملف لكل طفل وولي أمره، تحضير يومي واستلام وتسليم مسجل، باقات واشتراكات بتطلع فواتيرها، ورسائل للأهل، وتقارير جاهزة للإدارة.',
+                        en: 'Nabta brings it all into one system: a profile per child and guardian, recorded daily attendance and pickup, subscription plans that generate invoices, parent messaging and ready-made management reports.'
+                    },
+                    features: [
+                        { ar: 'ملفات الأطفال وأولياء الأمور والفصول', en: 'Children, guardians and classroom records' },
+                        { ar: 'التحضير اليومي وسجل الاستلام والتسليم', en: 'Daily attendance with pickup and drop-off log' },
+                        { ar: 'باقات الاشتراك والفواتير والمدفوعات', en: 'Subscription plans, invoices and payments' },
+                        { ar: 'رسائل وإشعارات لأولياء الأمور', en: 'Parent messages and notifications' },
+                        { ar: 'تقارير مالية وإدارية وصلاحيات للمستخدمين', en: 'Financial and management reports with user permissions' }
+                    ]
+                },
                 'el-sokkary-erp': {
                     slug: 'el-sokkary-erp',
                     title: {

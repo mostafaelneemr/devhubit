@@ -598,6 +598,92 @@
                x-text="lang === 'ar' ? 'اضغط على أي مشروع لاستكشاف دراسة الحالة الفنية، المعمارية السحابية، والتفاصيل التشغيلية.' : 'Click on any project card to view the complete technical case study, cloud architecture, and live UI captures.'">Click on any project card to view the complete technical case study, cloud architecture, and live UI captures.</p>
         </div>
 
+        <!-- Flagship Products Spotlight: Nabta (nursery) + Hessa (education center) -->
+        <div class="mb-16" data-aos="fade-up">
+            <div class="flex items-center justify-center gap-2 mb-6">
+                <span class="h-px w-10 bg-emerald-300"></span>
+                <span class="text-emerald-700 font-extrabold text-xs uppercase tracking-widest"
+                      x-text="lang === 'ar' ? 'أنظمتنا الرئيسية - جربها بنفسك' : 'Our Flagship Products - Try Them Yourself'">Our Flagship Products - Try Them Yourself</span>
+                <span class="h-px w-10 bg-emerald-300"></span>
+            </div>
+
+            <div class="grid lg:grid-cols-5 gap-6">
+                <!-- Nabta: Nursery Management System -->
+                <div class="lg:col-span-3 bg-white rounded-3xl overflow-hidden border-2 border-emerald-500/30 shadow-xl shadow-emerald-500/10 hover:shadow-2xl hover:border-emerald-500/60 transition-all duration-500 group flex flex-col">
+                    <a href="project-details.html?project=nabta-nursery" class="block h-64 bg-slate-900 overflow-hidden relative">
+                        <img src="img/projects/nabta-nursery/card.webp" width="800" height="500"
+                             alt="Nabta nursery management system dashboard with attendance and pickup indicators"
+                             loading="lazy" decoding="async"
+                             class="w-full h-full object-cover object-top transition duration-700 group-hover:scale-105">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent"></div>
+                        <span class="absolute top-4 left-4 bg-emerald-600 text-white text-[11px] font-extrabold px-3 py-1 rounded-lg shadow-md flex items-center gap-1.5">
+                            <span class="w-2 h-2 rounded-full bg-white animate-pulse"></span>
+                            <span x-text="lang === 'ar' ? 'ديمو مباشر متاح' : 'Live Demo Available'">Live Demo Available</span>
+                        </span>
+                    </a>
+                    <div class="p-7 flex flex-col gap-4 flex-1">
+                        <div class="flex items-center gap-3">
+                            <div class="w-11 h-11 rounded-2xl bg-emerald-500 text-white flex items-center justify-center text-lg shadow-md shadow-emerald-500/30">
+                                <i class="fa-solid fa-seedling"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-black text-slate-900" x-text="lang === 'ar' ? 'نبتة' : 'Nabta'">Nabta</h3>
+                                <p class="text-emerald-700 text-xs font-bold" x-text="lang === 'ar' ? 'نظام إدارة الحضانات المتكامل' : 'All-in-One Nursery Management System'">All-in-One Nursery Management System</p>
+                            </div>
+                        </div>
+                        <p class="text-slate-600 text-sm leading-relaxed"
+                           x-text="lang === 'ar' ? 'حضانتك كلها في شاشة واحدة: التحضير اليومي والاستلام والتسليم، الاشتراكات والفواتير، الرسائل لأولياء الأمور، وتقارير جاهزة للإدارة.' : 'Your whole nursery on one screen: daily attendance and pickup, subscriptions and invoices, parent messaging and ready-made management reports.'">Your whole nursery on one screen: daily attendance and pickup, subscriptions and invoices, parent messaging and ready-made management reports.</p>
+                        <div class="flex flex-wrap gap-1.5">
+                            <span class="bg-emerald-50 text-emerald-800 text-[11px] px-2.5 py-1 rounded-md font-bold" x-text="lang === 'ar' ? 'الحضور والاستلام' : 'Attendance & Pickup'">Attendance & Pickup</span>
+                            <span class="bg-emerald-50 text-emerald-800 text-[11px] px-2.5 py-1 rounded-md font-bold" x-text="lang === 'ar' ? 'الاشتراكات والفواتير' : 'Subscriptions & Invoices'">Subscriptions & Invoices</span>
+                            <span class="bg-emerald-50 text-emerald-800 text-[11px] px-2.5 py-1 rounded-md font-bold" x-text="lang === 'ar' ? 'رسائل أولياء الأمور' : 'Parent Messaging'">Parent Messaging</span>
+                            <span class="bg-emerald-50 text-emerald-800 text-[11px] px-2.5 py-1 rounded-md font-bold" x-text="lang === 'ar' ? 'التقارير المالية' : 'Financial Reports'">Financial Reports</span>
+                        </div>
+                        <div class="flex flex-wrap gap-3 mt-auto pt-2">
+                            <a href="https://education.devhubit.com/" target="_blank" rel="noopener"
+                               class="bg-emerald-600 hover:bg-emerald-700 text-white px-5 py-2.5 rounded-xl font-bold text-sm shadow-lg shadow-emerald-600/20 transition flex items-center gap-2">
+                                <i class="fa-solid fa-play"></i>
+                                <span x-text="lang === 'ar' ? 'جرّب الديمو' : 'Try the Demo'">Try the Demo</span>
+                            </a>
+                            <a href="project-details.html?project=nabta-nursery"
+                               class="bg-slate-100 hover:bg-slate-200 text-slate-800 px-5 py-2.5 rounded-xl font-bold text-sm transition flex items-center gap-2">
+                                <i class="fa-regular fa-images"></i>
+                                <span x-text="lang === 'ar' ? 'الشاشات والتفاصيل' : 'Screens & Details'">Screens & Details</span>
+                            </a>
+                            <a href="https://wa.me/201555646040?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A8%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AA%D8%B1%20%D8%B9%D9%86%20%D9%86%D8%B8%D8%A7%D9%85%20%D9%86%D8%A8%D8%AA%D8%A9%20%D9%84%D9%84%D8%AD%D8%B6%D8%A7%D9%86%D8%A7%D8%AA" target="_blank" rel="noopener"
+                               class="text-emerald-700 hover:text-emerald-800 px-2 py-2.5 font-bold text-sm transition flex items-center gap-2">
+                                <i class="fa-brands fa-whatsapp text-lg"></i>
+                                <span x-text="lang === 'ar' ? 'اطلبه لحضانتك' : 'Get it for your nursery'">Get it for your nursery</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hessa: Education Center System (demo coming soon) -->
+                <div class="lg:col-span-2 rounded-3xl p-7 flex flex-col gap-4 bg-gradient-to-br from-indigo-950 via-brand-900 to-indigo-900 text-white shadow-xl relative overflow-hidden">
+                    <div class="absolute -top-16 -right-16 w-56 h-56 rounded-full bg-indigo-500/20 blur-2xl"></div>
+                    <span class="self-start bg-amber-400 text-indigo-950 text-[11px] font-extrabold px-3 py-1 rounded-lg relative"
+                          x-text="lang === 'ar' ? 'الديمو قريباً' : 'Demo Coming Soon'">Demo Coming Soon</span>
+                    <div class="flex items-center gap-3 relative">
+                        <div class="w-11 h-11 rounded-2xl bg-white/10 border border-white/20 flex items-center justify-center text-lg">
+                            <i class="fa-solid fa-chalkboard-user"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-black" x-text="lang === 'ar' ? 'حصة' : 'Hessa'">Hessa</h3>
+                            <p class="text-indigo-200 text-xs font-bold" x-text="lang === 'ar' ? 'نظام إدارة السناتر التعليمية' : 'Education Center Management System'">Education Center Management System</p>
+                        </div>
+                    </div>
+                    <p class="text-indigo-100/90 text-sm leading-relaxed relative"
+                       x-text="lang === 'ar' ? 'نظام لإدارة السنتر التعليمي: الطلاب والمجموعات، الحصص والحضور، والمصروفات والتحصيل، في مكان واحد.' : 'A system to run your education center: students and groups, sessions and attendance, fees and collections, all in one place.'">A system to run your education center: students and groups, sessions and attendance, fees and collections, all in one place.</p>
+                    <a href="https://wa.me/201555646040?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A8%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%AF%D9%8A%D9%85%D9%88%20%D9%86%D8%B8%D8%A7%D9%85%20%D8%AD%D8%B5%D8%A9%20%D9%84%D9%84%D8%B3%D9%86%D8%A7%D8%AA%D8%B1" target="_blank" rel="noopener"
+                       class="mt-auto self-start bg-white text-indigo-950 hover:bg-amber-300 px-5 py-2.5 rounded-xl font-bold text-sm transition flex items-center gap-2 relative">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                        <span x-text="lang === 'ar' ? 'احجز ديمو أول ما ينزل' : 'Book an early demo'">Book an early demo</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
         <!-- Filter Tabs (Alpine.js State) -->
         <div class="flex flex-wrap justify-center gap-3 mb-14" data-aos="fade-up" data-aos-delay="100">
             <button @click="activeProjectCategory = 'all'"
