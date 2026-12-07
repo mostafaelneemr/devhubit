@@ -607,9 +607,9 @@
                 <span class="h-px w-10 bg-emerald-300"></span>
             </div>
 
-            <div class="grid lg:grid-cols-5 gap-6">
+            <div class="grid lg:grid-cols-2 gap-6">
                 <!-- Nabta: Nursery Management System -->
-                <div class="lg:col-span-3 bg-white rounded-3xl overflow-hidden border-2 border-emerald-500/30 shadow-xl shadow-emerald-500/10 hover:shadow-2xl hover:border-emerald-500/60 transition-all duration-500 group flex flex-col">
+                <div class="bg-white rounded-3xl overflow-hidden border-2 border-emerald-500/30 shadow-xl shadow-emerald-500/10 hover:shadow-2xl hover:border-emerald-500/60 transition-all duration-500 group flex flex-col">
                     <a href="project-details.html?project=nabta-nursery" class="block h-64 bg-slate-900 overflow-hidden relative">
                         <img src="img/projects/nabta-nursery/card.webp" width="800" height="500"
                              alt="Nabta nursery management system dashboard with attendance and pickup indicators"
@@ -659,27 +659,55 @@
                     </div>
                 </div>
 
-                <!-- Hessa: Education Center System (demo coming soon) -->
-                <div class="lg:col-span-2 rounded-3xl p-7 flex flex-col gap-4 bg-gradient-to-br from-indigo-950 via-brand-900 to-indigo-900 text-white shadow-xl relative overflow-hidden">
-                    <div class="absolute -top-16 -right-16 w-56 h-56 rounded-full bg-indigo-500/20 blur-2xl"></div>
-                    <span class="self-start bg-amber-400 text-indigo-950 text-[11px] font-extrabold px-3 py-1 rounded-lg relative"
-                          x-text="lang === 'ar' ? 'الديمو قريباً' : 'Demo Coming Soon'">Demo Coming Soon</span>
-                    <div class="flex items-center gap-3 relative">
-                        <div class="w-11 h-11 rounded-2xl bg-white/10 border border-white/20 flex items-center justify-center text-lg">
-                            <i class="fa-solid fa-chalkboard-user"></i>
+                <!-- Hessa: Education Center Management System -->
+                <div class="bg-white rounded-3xl overflow-hidden border-2 border-indigo-500/30 shadow-xl shadow-indigo-500/10 hover:shadow-2xl hover:border-indigo-500/60 transition-all duration-500 group flex flex-col">
+                    <a href="project-details.html?project=hessa-center" class="block h-64 bg-slate-900 overflow-hidden relative">
+                        <img src="img/projects/hessa-center/card.webp" width="800" height="500"
+                             alt="Hessa education center system attendance sheet for a class session"
+                             loading="lazy" decoding="async"
+                             class="w-full h-full object-cover object-top transition duration-700 group-hover:scale-105">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent"></div>
+                        <span class="absolute top-4 left-4 bg-indigo-600 text-white text-[11px] font-extrabold px-3 py-1 rounded-lg shadow-md flex items-center gap-1.5">
+                            <span class="w-2 h-2 rounded-full bg-white animate-pulse"></span>
+                            <span x-text="lang === 'ar' ? 'ديمو مباشر متاح' : 'Live Demo Available'">Live Demo Available</span>
+                        </span>
+                    </a>
+                    <div class="p-7 flex flex-col gap-4 flex-1">
+                        <div class="flex items-center gap-3">
+                            <div class="w-11 h-11 rounded-2xl bg-indigo-600 text-white flex items-center justify-center text-lg shadow-md shadow-indigo-600/30">
+                                <i class="fa-solid fa-chalkboard-user"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-black text-slate-900" x-text="lang === 'ar' ? 'حصّة' : 'Hessa'">Hessa</h3>
+                                <p class="text-indigo-700 text-xs font-bold" x-text="lang === 'ar' ? 'نظام إدارة السناتر التعليمية' : 'Education Center Management System'">Education Center Management System</p>
+                            </div>
                         </div>
-                        <div>
-                            <h3 class="text-2xl font-black" x-text="lang === 'ar' ? 'حصة' : 'Hessa'">Hessa</h3>
-                            <p class="text-indigo-200 text-xs font-bold" x-text="lang === 'ar' ? 'نظام إدارة السناتر التعليمية' : 'Education Center Management System'">Education Center Management System</p>
+                        <p class="text-slate-600 text-sm leading-relaxed"
+                           x-text="lang === 'ar' ? 'السنتر كله في مكان واحد: المجموعات والحصص، الغياب في أقل من دقيقة، مصاريف الطلبة، وحسابات المدرسين.' : 'Your whole center in one place: groups and sessions, attendance in under a minute, student fees and teacher payouts.'">Your whole center in one place: groups and sessions, attendance in under a minute, student fees and teacher payouts.</p>
+                        <div class="flex flex-wrap gap-1.5">
+                            <span class="bg-indigo-50 text-indigo-800 text-[11px] px-2.5 py-1 rounded-md font-bold" x-text="lang === 'ar' ? 'الحصص والحضور' : 'Sessions & Attendance'">Sessions & Attendance</span>
+                            <span class="bg-indigo-50 text-indigo-800 text-[11px] px-2.5 py-1 rounded-md font-bold" x-text="lang === 'ar' ? 'المجموعات والمدرسين' : 'Groups & Teachers'">Groups & Teachers</span>
+                            <span class="bg-indigo-50 text-indigo-800 text-[11px] px-2.5 py-1 rounded-md font-bold" x-text="lang === 'ar' ? 'مصاريف الطلبة' : 'Student Fees'">Student Fees</span>
+                            <span class="bg-indigo-50 text-indigo-800 text-[11px] px-2.5 py-1 rounded-md font-bold" x-text="lang === 'ar' ? 'حسابات المدرسين' : 'Teacher Payouts'">Teacher Payouts</span>
+                        </div>
+                        <div class="flex flex-wrap gap-3 mt-auto pt-2">
+                            <a href="https://hessa.devhubit.com/" target="_blank" rel="noopener"
+                               class="bg-indigo-600 hover:bg-indigo-700 text-white px-5 py-2.5 rounded-xl font-bold text-sm shadow-lg shadow-indigo-600/20 transition flex items-center gap-2">
+                                <i class="fa-solid fa-play"></i>
+                                <span x-text="lang === 'ar' ? 'جرّب الديمو' : 'Try the Demo'">Try the Demo</span>
+                            </a>
+                            <a href="project-details.html?project=hessa-center"
+                               class="bg-slate-100 hover:bg-slate-200 text-slate-800 px-5 py-2.5 rounded-xl font-bold text-sm transition flex items-center gap-2">
+                                <i class="fa-regular fa-images"></i>
+                                <span x-text="lang === 'ar' ? 'الشاشات والتفاصيل' : 'Screens & Details'">Screens & Details</span>
+                            </a>
+                            <a href="https://wa.me/201555646040?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A8%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AA%D8%B1%20%D8%B9%D9%86%20%D9%86%D8%B8%D8%A7%D9%85%20%D8%AD%D8%B5%D8%A9%20%D9%84%D9%84%D8%B3%D9%86%D8%A7%D8%AA%D8%B1" target="_blank" rel="noopener"
+                               class="text-indigo-700 hover:text-indigo-800 px-2 py-2.5 font-bold text-sm transition flex items-center gap-2">
+                                <i class="fa-brands fa-whatsapp text-lg"></i>
+                                <span x-text="lang === 'ar' ? 'اطلبه لسنترك' : 'Get it for your center'">Get it for your center</span>
+                            </a>
                         </div>
                     </div>
-                    <p class="text-indigo-100/90 text-sm leading-relaxed relative"
-                       x-text="lang === 'ar' ? 'نظام لإدارة السنتر التعليمي: الطلاب والمجموعات، الحصص والحضور، والمصروفات والتحصيل، في مكان واحد.' : 'A system to run your education center: students and groups, sessions and attendance, fees and collections, all in one place.'">A system to run your education center: students and groups, sessions and attendance, fees and collections, all in one place.</p>
-                    <a href="https://wa.me/201555646040?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A8%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%AF%D9%8A%D9%85%D9%88%20%D9%86%D8%B8%D8%A7%D9%85%20%D8%AD%D8%B5%D8%A9%20%D9%84%D9%84%D8%B3%D9%86%D8%A7%D8%AA%D8%B1" target="_blank" rel="noopener"
-                       class="mt-auto self-start bg-white text-indigo-950 hover:bg-amber-300 px-5 py-2.5 rounded-xl font-bold text-sm transition flex items-center gap-2 relative">
-                        <i class="fa-brands fa-whatsapp text-lg"></i>
-                        <span x-text="lang === 'ar' ? 'احجز ديمو أول ما ينزل' : 'Book an early demo'">Book an early demo</span>
-                    </a>
                 </div>
             </div>
         </div>

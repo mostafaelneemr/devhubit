@@ -512,6 +512,7 @@
             
             slugList: [
                 'nabta-nursery',
+                'hessa-center',
                 'el-sokkary-erp',
                 'gym-management',
                 'efento-iot',
@@ -522,6 +523,75 @@
             ],
 
             projects: {
+                'hessa-center': {
+                    slug: 'hessa-center',
+                    title: {
+                        ar: 'حصّة - نظام إدارة السناتر التعليمية',
+                        en: 'Hessa - Education Center Management System'
+                    },
+                    tagline: {
+                        ar: 'نظام سحابي يدير السنتر التعليمي كله: المجموعات والمواعيد، الحصص والحضور، مصاريف الطلبة، وحسابات ومستحقات المدرسين.',
+                        en: 'A cloud platform that runs the whole education center: groups and schedules, sessions and attendance, student fees, and teacher payouts.'
+                    },
+                    category: {
+                        ar: 'أنظمة التعليم والحضانات',
+                        en: 'Education & Nursery Systems'
+                    },
+                    industry: {
+                        ar: 'السناتر التعليمية والدروس الخصوصية',
+                        en: 'Education & Tutoring Centers'
+                    },
+                    type: {
+                        ar: 'منصة إدارة سحابية (SaaS) - ديمو متاح للتجربة',
+                        en: 'Cloud Management Platform (SaaS) - Live Demo Available'
+                    },
+                    urlDisplay: 'hessa.devhubit.com/system',
+                    liveUrl: 'https://hessa.devhubit.com/',
+                    heroImage: 'img/projects/hessa-center/attendance.webp',
+                    techStack: ['Sessions & Attendance', 'Groups & Teachers', 'Student Fees', 'Teacher Payouts'],
+                    gallery: [
+                        {
+                            img: 'img/projects/hessa-center/attendance.webp',
+                            title: { ar: 'كشف حضور الحصة', en: 'Session Attendance Sheet' },
+                            desc: { ar: 'افتح الحصة وسجّل الحاضر والمتأخر والغائب في أقل من دقيقة، أو بكود الطالب.', en: 'Open a session and mark present, late or absent in under a minute, or by student code.' }
+                        },
+                        {
+                            img: 'img/projects/hessa-center/groups.webp',
+                            title: { ar: 'المجموعات', en: 'Groups' },
+                            desc: { ar: 'كل مجموعة بمدرسها وقاعتها وفرعها وعدد طلابها وأسعارها بالشهر أو الحصة.', en: 'Each group with its teacher, room, branch, enrollment and monthly or per-session prices.' }
+                        },
+                        {
+                            img: 'img/projects/hessa-center/students.webp',
+                            title: { ar: 'الطلاب', en: 'Students' },
+                            desc: { ar: 'بحث بالاسم أو الكود أو رقم ولي الأمر، وفلترة بالصف والفرع.', en: 'Search by name, code or guardian phone, and filter by grade and branch.' }
+                        },
+                        {
+                            img: 'img/projects/hessa-center/student-profile.webp',
+                            title: { ar: 'ملف الطالب', en: 'Student Profile' },
+                            desc: { ar: 'مجموعات الطالب وطريقة الدفع وسجل كل ما حدث على حسابه.', en: 'The student\'s groups, payment plan and a full activity log.' }
+                        },
+                        {
+                            img: 'img/projects/hessa-center/dashboard.webp',
+                            title: { ar: 'لوحة المؤشرات', en: 'Dashboard' },
+                            desc: { ar: 'الطلاب والحضور والتحصيل في نظرة واحدة.', en: 'Students, attendance and collections at a glance.' }
+                        }
+                    ],
+                    challenge: {
+                        ar: 'السناتر بتدير الغياب بكشوف ورق لكل مجموعة، والمصاريف بدفتر أو إكسل، وحساب المدرس آخر الشهر بالآلة الحاسبة. النتيجة: مصاريف بتضيع، وخلافات على مستحقات المدرسين، وأولياء أمور بيسألوا كل يوم.',
+                        en: 'Centers track attendance on paper per group, fees in notebooks or spreadsheets, and teacher payouts by hand at month end, so fees slip, payout disputes happen and parents call daily.'
+                    },
+                    solution: {
+                        ar: 'حصّة بيربط كل ده ببعض: الحصة اللي بتتقفل بتتحسب في مستحقات المدرس، والطالب المسجّل في مجموعة بتطلع فاتورته، وولي الأمر بيوصله تنبيه لو ابنه غاب.',
+                        en: 'Hessa connects it all: a closed session counts toward the teacher\'s payout, an enrolled student gets invoiced, and guardians can be alerted when their child is absent.'
+                    },
+                    features: [
+                        { ar: 'مجموعات وجدول مواعيد وقاعات وفروع', en: 'Groups, schedules, rooms and branches' },
+                        { ar: 'فتح الحصة وتسجيل الحضور يدويًا أو بكود الطالب', en: 'Open sessions and take attendance manually or by student code' },
+                        { ar: 'فواتير ومدفوعات وسندات قبض للطلبة', en: 'Student invoices, payments and receipts' },
+                        { ar: 'حسابات ومستحقات المدرسين (ثابت أو بالحصة)', en: 'Teacher payouts (fixed or per session)' },
+                        { ar: 'تنبيهات غياب ورسائل لأولياء الأمور وتقارير إدارية', en: 'Absence alerts, guardian messages and management reports' }
+                    ]
+                },
                 'nabta-nursery': {
                     slug: 'nabta-nursery',
                     title: {
